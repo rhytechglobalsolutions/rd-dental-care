@@ -154,7 +154,7 @@ export default function Services() {
           <div>
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-10 bg-[#b38b3d]" />
-              <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#a9823b]">
+              <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#cfa216]">
                 Our treatments
               </span>
             </div>
@@ -214,7 +214,7 @@ export default function Services() {
 
               <div className="mb-6 flex items-center gap-3">
                 <span className="h-px w-10 bg-[#b38b3d]" />
-                <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#a9823b]">
+                <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#cfa216]">
                   The treatment collection
                 </span>
               </div>
@@ -246,7 +246,7 @@ export default function Services() {
 
               <div className="h-14 w-px bg-[#b38b3d]/40" />
 
-              <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[#b38b3d]/40 text-[#a9823b]">
+              <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[#b38b3d]/40 text-[#cfa216]">
                 <Stethoscope size={20} strokeWidth={1.3} />
               </div>
 
@@ -288,7 +288,7 @@ export default function Services() {
 
             <Link
               href="/contact"
-              className="group inline-flex shrink-0 items-center gap-4 text-[9px] font-bold uppercase tracking-[0.2em] text-[#a9823b]"
+              className="group inline-flex shrink-0 items-center gap-4 text-[9px] font-bold uppercase tracking-[0.2em] text-[#cfa216]"
             >
               Discuss your needs
               <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#b38b3d]/40 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#102b50] group-hover:text-white">

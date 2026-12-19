@@ -12,7 +12,7 @@ export default function SectionTitle({
   return (
     <div className="max-w-3xl">
       <div
-        className={`mb-5 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] ${light ? "text-[#dfbf79]" : "text-[#a9823b]"}`}
+        className={`mb-5 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[.24em] ${light ? "text-[#dfbf79]" : "text-[#cfa216]"}`}
       >
         <span className="h-px w-9 bg-current" />
         {eyebrow}

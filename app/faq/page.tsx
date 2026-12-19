@@ -206,7 +206,7 @@ export default function FAQPage() {
       </section>
 
       {/* CONTACT CTA */}
-      <section className="bg-[#f1eee7] px-6 py-24 md:px-12 md:py-28">
+      <section className="bg-[#f1eee7] px-6 py-18 md:px-12 md:py-28">
         <div className="mx-auto grid max-w-[1200px] items-center gap-10 md:grid-cols-[1fr_auto]">
           <div>
             <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#a47d38]">

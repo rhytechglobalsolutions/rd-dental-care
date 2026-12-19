@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function Contact() {
   return (
     <>
-      <section className="bg-[#102b50] px-6 py-24 text-white md:py-32">
+      <section className="bg-[#102b50] px-6 py-18 text-white md:py-32">
         <div className="mx-auto max-w-7xl">
           <div className="text-[10px] uppercase tracking-[.25em] text-[#dfbf79]">
             We’re here to help

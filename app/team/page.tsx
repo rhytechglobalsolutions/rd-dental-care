@@ -156,7 +156,7 @@ export default function Team() {
       </section>
 
       {/* INTRODUCTION */}
-      <section className="mx-auto max-w-[1440px] px-6 py-24 md:px-12 md:py-32 lg:px-20">
+      <section className="mx-auto max-w-[1440px] px-6 py-18 md:px-12 md:py-32 lg:px-20">
         <div className="grid gap-12 lg:grid-cols-[0.75fr_1.25fr] lg:gap-28">
           <div>
             <span className="flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.3em] text-[#a47d38]">
@@ -194,7 +194,7 @@ export default function Team() {
       {/* CLINICIAN SECTION */}
       <section
         id="our-clinicians"
-        className="relative bg-[#f1eee7] py-24 md:py-32"
+        className="relative bg-[#f1eee7] py-18 md:py-32"
       >
         <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20">
           <div className="flex flex-col justify-between gap-8 border-b border-[#102b50]/15 pb-12 md:flex-row md:items-end">
@@ -319,7 +319,7 @@ export default function Team() {
       </section>
 
       {/* CARE PHILOSOPHY */}
-      <section className="relative overflow-hidden bg-[#102b50] py-24 text-white md:py-32">
+      <section className="relative overflow-hidden bg-[#102b50] py-18 text-white md:py-32">
         <div className="absolute -left-40 -top-40 h-[500px] w-[500px] rounded-full border border-white/[0.06]" />
         <div className="absolute -left-20 -top-20 h-[340px] w-[340px] rounded-full border border-[#d7b56d]/15" />
 
@@ -380,7 +380,7 @@ export default function Team() {
       </section>
 
       {/* FINAL CTA */}
-      <section className="relative overflow-hidden bg-[#f1eee7] px-6 py-24 md:px-12 md:py-32">
+      <section className="relative overflow-hidden bg-[#f1eee7] px-6 py-18 md:px-12 md:py-32">
         <div className="mx-auto max-w-[1100px] text-center">
           <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#a47d38]">
             Begin your care journey

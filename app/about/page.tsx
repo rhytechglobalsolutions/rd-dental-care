@@ -184,7 +184,7 @@ export default function About() {
 
       <section
         id="our-journey"
-        className="relative overflow-hidden bg-[#fbfaf7] py-24 md:py-36"
+        className="relative overflow-hidden bg-[#fbfaf7] py-18 md:py-36"
       >
 
         <div className="pointer-events-none absolute -right-48 top-20 h-[550px] w-[550px] rounded-full border border-[#b38b3d]/10" />
@@ -196,7 +196,7 @@ export default function About() {
             <div>
               <div className="mb-5 flex items-center gap-3">
                 <span className="h-px w-10 bg-[#b38b3d]" />
-                <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#a9823b]">
+                <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#cfa216]">
                   Our journey · 2008 onwards
                 </span>
               </div>
@@ -269,7 +269,7 @@ export default function About() {
 
               <div className="mb-6 flex items-center gap-3">
                 <span className="h-px w-9 bg-[#b38b3d]" />
-                <span className="text-[9px] font-bold uppercase tracking-[0.25em] text-[#a9823b]">
+                <span className="text-[9px] font-bold uppercase tracking-[0.25em] text-[#cfa216]">
                   The foundation
                 </span>
               </div>
@@ -319,7 +319,7 @@ export default function About() {
 
               <Link
                 href="/clinics"
-                className="group mt-9 inline-flex items-center gap-4 text-[9px] font-bold uppercase tracking-[0.2em] text-[#a9823b]"
+                className="group mt-9 inline-flex items-center gap-4 text-[9px] font-bold uppercase tracking-[0.2em] text-[#cfa216]"
               >
                 Discover our locations
                 <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#b38b3d]/40 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#102b50] group-hover:text-white">
@@ -338,7 +338,7 @@ export default function About() {
           BRAND PHILOSOPHY — DARK LUXURY SECTION
       ====================================================== */}
 
-      <section className="relative overflow-hidden bg-[#102b50] px-6 py-24 md:py-36">
+      <section className="relative overflow-hidden bg-[#102b50] px-6 py-18 md:py-36">
 
         <div className="pointer-events-none absolute -right-40 -top-40 h-[600px] w-[600px] rounded-full border border-white/[0.06]" />
         <div className="pointer-events-none absolute -right-20 -top-20 h-[360px] w-[360px] rounded-full border border-[#dfbf79]/10" />
@@ -434,7 +434,7 @@ export default function About() {
           CLOSING BRAND STATEMENT
       ====================================================== */}
 
-      <section className="relative overflow-hidden bg-[#f1eee7] px-6 py-24 md:py-32">
+      <section className="relative overflow-hidden bg-[#f1eee7] px-6 py-18 md:py-32">
 
         <div className="pointer-events-none absolute -left-32 top-0 h-[450px] w-[450px] rounded-full border border-[#b38b3d]/10" />
 
@@ -442,7 +442,7 @@ export default function About() {
 
           <div className="mx-auto mb-8 flex items-center justify-center gap-3">
             <span className="h-px w-10 bg-[#b38b3d]" />
-            <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#a9823b]">
+            <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#cfa216]">
               Our commitment
             </span>
             <span className="h-px w-10 bg-[#b38b3d]" />

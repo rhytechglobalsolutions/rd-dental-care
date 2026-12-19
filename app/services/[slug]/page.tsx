@@ -176,7 +176,7 @@ export default async function ServiceDetail({
       </section>
 
       {/* INTRODUCTION */}
-      <section className="mx-auto grid max-w-[1440px] gap-14 px-6 py-24 md:px-12 md:py-32 lg:grid-cols-[0.85fr_1.15fr] lg:gap-24 lg:px-20">
+      <section className="mx-auto grid max-w-[1440px] gap-14 px-6 py-18 md:px-12 md:py-32 lg:grid-cols-[0.85fr_1.15fr] lg:gap-24 lg:px-20">
         <div>
           <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#a47d38]">
             An introduction
@@ -218,7 +218,7 @@ export default async function ServiceDetail({
       </section>
 
       {/* BENEFITS */}
-      <section className="bg-[#f1eee7] py-24 md:py-32">
+      <section className="bg-[#f1eee7] py-18 md:py-32">
         <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20">
           <div className="max-w-2xl">
             <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#a47d38]">
@@ -252,7 +252,7 @@ export default async function ServiceDetail({
       </section>
 
       {/* SUITABILITY */}
-      <section className="mx-auto grid max-w-[1440px] gap-14 px-6 py-24 md:px-12 md:py-32 lg:grid-cols-2 lg:gap-24 lg:px-20">
+      <section className="mx-auto grid max-w-[1440px] gap-14 px-6 py-18 md:px-12 md:py-32 lg:grid-cols-2 lg:gap-24 lg:px-20">
         <div>
           <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#a47d38]">
             Is it right for you?
@@ -297,7 +297,7 @@ export default async function ServiceDetail({
       </section>
 
       {/* TREATMENT JOURNEY */}
-      <section className="bg-[#071a32] py-24 text-white md:py-32">
+      <section className="bg-[#071a32] py-18 text-white md:py-32">
         <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20">
           <div className="max-w-2xl">
             <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#dfbf79]">
@@ -329,7 +329,7 @@ export default async function ServiceDetail({
       </section>
 
       {/* AFTERCARE */}
-      <section className="mx-auto grid max-w-[1440px] gap-12 px-6 py-24 md:px-12 md:py-32 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24 lg:px-20">
+      <section className="mx-auto grid max-w-[1440px] gap-12 px-6 py-18 md:px-12 md:py-32 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24 lg:px-20">
         <div>
           <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#a47d38]">
             Beyond the appointment
@@ -354,7 +354,7 @@ export default async function ServiceDetail({
       </section>
 
       {/* SERVICE FAQ */}
-      <section className="bg-[#f1eee7] py-24 md:py-28">
+      <section className="bg-[#f1eee7] py-18 md:py-28">
         <div className="mx-auto max-w-4xl px-6 md:px-12">
           <div className="text-center">
             <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#a47d38]">
@@ -402,7 +402,7 @@ export default async function ServiceDetail({
       </section>
 
       {/* RELATED SERVICES */}
-      <section className="mx-auto max-w-[1440px] px-6 py-24 md:px-12 md:py-32 lg:px-20">
+      <section className="mx-auto max-w-[1440px] px-6 py-18 md:px-12 md:py-32 lg:px-20">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>
             <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#a47d38]">
@@ -439,7 +439,7 @@ export default async function ServiceDetail({
       </section>
 
       {/* FINAL CTA */}
-      <section className="relative overflow-hidden bg-[#102b50] px-6 py-24 text-center text-white md:px-12 md:py-32">
+      <section className="relative overflow-hidden bg-[#102b50] px-6 py-18 text-center text-white md:px-12 md:py-32">
         <div className="pointer-events-none absolute -right-20 -top-40 h-96 w-96 rounded-full border border-white/10" />
         <div className="pointer-events-none absolute -right-5 -top-24 h-64 w-64 rounded-full border border-[#d7b56d]/20" />
         <div className="relative mx-auto max-w-3xl">

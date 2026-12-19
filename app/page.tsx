@@ -19,6 +19,7 @@ import { motion } from "framer-motion";
 import ServiceCard from "@/components/ServiceCard";
 import CTA from "@/components/CTA";
 import { clinics, services } from "@/lib/site";
+import GoogleReviews from "@/components/GoogleReviews";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 35 },
@@ -33,8 +34,8 @@ const transition = {
 function Eyebrow({ children }: { children: React.ReactNode }) {
   return (
     <div className="mb-6 flex items-center gap-3">
-      <span className="h-px w-9 bg-[#b38b3d]" />
-      <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#a9823b]">
+      <span className="h-px w-9 bg-[#cfa216]" />
+      <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#cfa216]">
         {children}
       </span>
     </div>
@@ -77,9 +78,9 @@ function SectionHeading({
 
 function StorySection() {
   return (
-    <section className="relative overflow-hidden bg-[#fbfaf7] py-24 md:py-36">
-      <div className="pointer-events-none absolute -right-40 top-20 h-[500px] w-[500px] rounded-full border border-[#b38b3d]/10" />
-      <div className="pointer-events-none absolute -right-24 top-36 h-[350px] w-[350px] rounded-full border border-[#b38b3d]/10" />
+    <section className="relative overflow-hidden bg-[#fbfaf7] py-18 md:py-36">
+      <div className="pointer-events-none absolute -right-40 top-20 h-[500px] w-[500px] rounded-full border border-[#cfa216]/10" />
+      <div className="pointer-events-none absolute -right-24 top-36 h-[350px] w-[350px] rounded-full border border-[#cfa216]/10" />
 
       <div className="relative mx-auto max-w-[1400px] px-6 lg:px-12">
         <div className="mb-16 flex flex-col justify-between gap-6 border-b border-[#102b50]/10 pb-8 md:flex-row md:items-end">
@@ -106,7 +107,7 @@ function StorySection() {
             <div>
               <h2 className="max-w-xl text-[clamp(2.8rem,5vw,5.2rem)] font-light leading-[1.08] tracking-[-0.065em] text-[#102b50]">
                 Dentistry with a
-                <span className="block  italic text-[#b38b3d]">
+                <span className="block  italic text-[#cfa216]">
                   deeper sense
                 </span>
                 of purpose.
@@ -126,21 +127,21 @@ function StorySection() {
 
               <Link
                 href="/about"
-                className="group mt-10 inline-flex items-center gap-5 border-b border-[#b38b3d]/60 pb-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#a9823b] transition-colors hover:text-[#102b50]"
+                className="group mt-10 inline-flex items-center gap-5 border-b border-[#cfa216]/60 pb-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#cfa216] transition-colors hover:text-[#102b50]"
               >
                 Discover our story
-                <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#b38b3d]/40 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#102b50] group-hover:text-white">
+                <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#cfa216]/40 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:bg-[#102b50] group-hover:text-white">
                   <ArrowUpRight size={15} />
                 </span>
               </Link>
             </div>
 
             <div className="mt-20 flex items-center gap-6 border-t border-[#102b50]/10 pt-8">
-              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-[#b38b3d]/30">
-                <Award size={25} strokeWidth={1.2} className="text-[#b38b3d]" />
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-[#cfa216]/30">
+                <Award size={25} strokeWidth={1.2} className="text-[#cfa216]" />
               </div>
               <div>
-                <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[#a9823b]">
+                <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[#cfa216]">
                   Our foundation
                 </p>
                 <p className="mt-1 text-sm text-[#102b50]">
@@ -213,8 +214,8 @@ function StorySection() {
             </div>
 
             <div className="relative mt-4 flex items-center gap-5 bg-[#f1ede4] px-6 py-7 md:mt-6 md:px-8 md:py-8">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#b38b3d]/30">
-                <HeartHandshake size={23} className="text-[#a9823b]" />
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[#cfa216]/30">
+                <HeartHandshake size={23} className="text-[#cfa216]" />
               </div>
               <div>
                 <p className=" text-xl italic text-[#102b50] md:text-2xl">
@@ -225,7 +226,7 @@ function StorySection() {
                   clarity.
                 </p>
               </div>
-              <span className="ml-auto hidden  text-5xl text-[#b38b3d]/25 md:block">
+              <span className="ml-auto hidden  text-5xl text-[#cfa216]/25 md:block">
                 “
               </span>
             </div>
@@ -238,8 +239,8 @@ function StorySection() {
 
 function ServicesSection() {
   return (
-    <section className="relative overflow-hidden bg-[#f1eee7] px-6 py-24 md:py-36">
-      <div className="pointer-events-none absolute -left-48 top-0 h-[500px] w-[500px] rounded-full border border-[#b38b3d]/10" />
+    <section className="relative overflow-hidden bg-[#f1eee7] px-6 py-18 md:py-36">
+      <div className="pointer-events-none absolute -left-48 top-0 h-[500px] w-[500px] rounded-full border border-[#cfa216]/10" />
 
       <div className="relative mx-auto max-w-7xl">
         <div className="flex flex-col justify-between gap-8 border-b border-[#102b50]/10 pb-12 lg:flex-row lg:items-end">
@@ -251,7 +252,7 @@ function ServicesSection() {
 
           <Link
             href="/services"
-            className="group inline-flex shrink-0 items-center gap-4 border-b border-[#b38b3d]/60 pb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#a9823b] transition-colors hover:text-[#102b50]"
+            className="group inline-flex shrink-0 items-center gap-4 border-b border-[#cfa216]/60 pb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#cfa216] transition-colors hover:text-[#102b50]"
           >
             Explore all treatments
             <ArrowUpRight
@@ -284,7 +285,7 @@ function ServicesSection() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#102b50] transition-colors hover:text-[#a9823b]"
+            className="inline-flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#102b50] transition-colors hover:text-[#cfa216]"
           >
             Discuss your dental needs <ArrowUpRight size={15} />
           </Link>
@@ -323,7 +324,7 @@ function WhyChooseUs() {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-white py-24 md:py-36">
+    <section className="relative overflow-hidden bg-white py-18 md:py-36">
       <div className="mx-auto grid max-w-[1400px] gap-16 px-6 lg:grid-cols-[1fr_1fr] lg:gap-24 lg:px-12">
         <motion.div
           variants={fadeUp}
@@ -380,11 +381,11 @@ function WhyChooseUs() {
                 key={title}
                 className="group flex gap-5 border-b border-[#eae4d8] py-6 first:border-t"
               >
-                <span className="pt-2 text-[9px] font-semibold tracking-widest text-[#b38b3d]">
+                <span className="pt-2 text-[9px] font-semibold tracking-widest text-[#cfa216]">
                   {number}
                 </span>
 
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#f5f1e9] text-[#a9823b] transition-colors duration-300 group-hover:bg-[#102b50] group-hover:text-[#dfbf79]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#f5f1e9] text-[#cfa216] transition-colors duration-300 group-hover:bg-[#102b50] group-hover:text-[#dfbf79]">
                   <Icon size={21} strokeWidth={1.4} />
                 </div>
 
@@ -397,17 +398,14 @@ function WhyChooseUs() {
                   </p>
                 </div>
 
-                <ArrowUpRight
-                  size={17}
-                  className="mt-2 text-[#b38b3d]/50 transition-all group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#102b50]"
-                />
+               
               </div>
             ))}
           </div>
 
           <Link
             href="/about"
-            className="group mt-9 inline-flex items-center gap-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#a9823b]"
+            className="group mt-9 inline-flex items-center gap-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#cfa216]"
           >
             More about our approach
             <ArrowUpRight
@@ -423,7 +421,7 @@ function WhyChooseUs() {
 
 function ClinicsSection() {
   return (
-    <section className="relative overflow-hidden bg-[#0b2341] px-6 py-24 md:py-36">
+    <section className="relative overflow-hidden bg-[#0b2341] px-6 py-18 md:py-36">
       <div className="pointer-events-none absolute -right-40 -top-40 h-[600px] w-[600px] rounded-full border border-white/[0.06]" />
       <div className="pointer-events-none absolute -right-20 -top-20 h-[360px] w-[360px] rounded-full border border-[#dfbf79]/10" />
 
@@ -520,8 +518,8 @@ function ReviewsSection() {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-[#f1eee7] px-6 py-24 md:py-36">
-      <div className="pointer-events-none absolute -left-40 bottom-0 h-[450px] w-[450px] rounded-full border border-[#b38b3d]/10" />
+    <section className="relative overflow-hidden bg-[#f1eee7] px-6 py-18 md:py-36">
+      <div className="pointer-events-none absolute -left-40 bottom-0 h-[450px] w-[450px] rounded-full border border-[#cfa216]/10" />
 
       <div className="relative mx-auto grid max-w-7xl gap-16 lg:grid-cols-[0.75fr_1.25fr] lg:gap-24">
         <div className="lg:sticky lg:top-32 lg:self-start">
@@ -532,7 +530,7 @@ function ReviewsSection() {
           />
 
           <div className="mt-12 flex items-center gap-5 border-t border-[#102b50]/10 pt-7">
-            <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[#b38b3d]/30 text-[#a9823b]">
+            <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[#cfa216]/30 text-[#cfa216]">
               <HeartHandshake size={25} strokeWidth={1.3} />
             </div>
             <div>
@@ -546,80 +544,9 @@ function ReviewsSection() {
           </div>
         </div>
 
-        <div>
-          <div className="grid gap-5 md:grid-cols-2">
-            {reviews.map((review, index) => (
-              <motion.div
-                key={review.author}
-                variants={fadeUp}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ ...transition, delay: index * 0.1 }}
-                className="relative flex min-h-[300px] flex-col justify-between bg-white p-8 md:p-10"
-              >
-                <div className="flex items-center justify-between">
-                  <div className="flex gap-1 text-[#b38b3d]">
-                    {Array.from({ length: 5 }).map((_, i) => (
-                      <Star
-                        key={i}
-                        size={13}
-                        fill="currentColor"
-                        strokeWidth={0}
-                      />
-                    ))}
-                  </div>
-                  <Quote
-                    size={28}
-                    strokeWidth={1}
-                    className="text-[#b38b3d]/30"
-                  />
-                </div>
-
-                <p className="mt-9  text-[21px] leading-[1.65] text-[#102b50]">
-                  “{review.quote}”
-                </p>
-
-                <div className="mt-9 border-t border-[#102b50]/10 pt-5">
-                  <p className="text-[10px] font-bold uppercase tracking-[0.17em] text-[#102b50]">
-                    {review.author}
-                  </p>
-                  <p className="mt-2 text-[9px] uppercase tracking-[0.16em] text-[#9aa2ad]">
-                    Google review
-                  </p>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-
-          <div className="mt-5 flex flex-col justify-between gap-6 bg-[#102b50] p-8 text-white md:flex-row md:items-center md:p-10">
-            <div>
-              <div className="flex gap-1 text-[#dfbf79]">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} size={13} fill="currentColor" strokeWidth={0} />
-                ))}
-              </div>
-              <p className="mt-4  text-3xl italic">Excellent</p>
-              <p className="mt-2 text-[10px] leading-5 text-white/50">
-                Based on 74 Google reviews, as displayed on the existing
-                website.
-              </p>
-            </div>
-
-            <a
-              href="https://www.google.com/search?q=RD+Dental+Care+Chennai+reviews"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center gap-4 border-b border-[#dfbf79]/50 pb-3 text-[9px] font-bold uppercase tracking-[0.2em] text-[#dfbf79] transition-colors hover:text-white"
-            >
-              Read patient reviews
-              <ArrowUpRight
-                size={16}
-                className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
-              />
-            </a>
-          </div>
-        </div>
+        <div className="min-w-0">
+  <GoogleReviews />
+</div>
       </div>
     </section>
   );
@@ -647,7 +574,7 @@ export default function Home() {
         <div className="pointer-events-none absolute inset-y-0 left-6 hidden w-px bg-white/10 lg:block" />
         <div className="pointer-events-none absolute inset-y-0 right-6 hidden w-px bg-white/10 lg:block" />
 
-        <div className="relative mx-auto flex min-h-[760px] max-w-[1400px] items-center px-6 pb-32 pt-36 sm:px-10 md:min-h-[900px] md:px-16 lg:min-h-[920px] lg:px-12">
+        <div className="relative mx-auto flex min-h-[760px] max-w-[1400px] items-center px-6 pb-18 pt-18 sm:px-10 md:min-h-[900px] md:px-16 lg:min-h-[920px] lg:px-12">
           <motion.div
             initial="hidden"
             animate="visible"
@@ -666,7 +593,7 @@ export default function Home() {
             >
               <span className="h-px w-12 bg-[#d7b56d]" />
               <span className="text-[9px] font-semibold uppercase tracking-[0.35em] text-[#e2c581] sm:text-[10px]">
-                Dr. Santhosh Dental Organization
+                RD Dental Care
               </span>
               <span className="hidden h-px w-12 bg-white/25 sm:block" />
               <span className="hidden text-[9px] uppercase tracking-[0.25em] text-white/45 sm:block">
@@ -729,7 +656,7 @@ export default function Home() {
             <motion.div
               variants={fadeUp}
               transition={transition}
-              className="mt-20 flex flex-wrap items-center gap-x-10 gap-y-5 border-t border-white/15 pt-7 md:mt-10"
+              className="hidden mt-10 md:flex flex-wrap items-center gap-x-10 gap-y-5 border-t border-white/15 pt-7 md:mt-10"
             >
               <div>
                 <div className="text-[25px] font-semibold tracking-tight text-[#dfbf79]">
@@ -757,6 +684,32 @@ export default function Home() {
                 <ArrowDown size={14} className="text-[#d7b56d]" />
               </div> */}
             </motion.div>
+
+            <motion.div
+  variants={fadeUp}
+  transition={transition}
+  className="mt-10 flex w-full flex-nowrap items-center gap-4 border-t border-white/15 pt-7 sm:gap-8 md:mt-10 md:gap-10 md:hidden"
+>
+  <div className="min-w-0 flex-1">
+    <div className="text-[22px] font-semibold tracking-tight text-[#dfbf79] sm:text-[25px]">
+      15<span className="text-lg">+</span>
+    </div>
+    <div className="mt-1 text-[7px] font-semibold uppercase tracking-[0.15em] text-white/50 sm:text-[8px] sm:tracking-[0.24em]">
+      Years of experience
+    </div>
+  </div>
+
+  <div className="h-10 w-px shrink-0 bg-white/20" />
+
+  <div className="min-w-0 flex-1">
+    <div className="whitespace-nowrap text-[19px] font-semibold tracking-tight text-white sm:text-[22px]">
+      Since 2008
+    </div>
+    <div className="mt-1 text-[7px] font-semibold uppercase tracking-[0.15em] text-white/50 sm:text-[8px] sm:tracking-[0.24em]">
+      A tradition of trust
+    </div>
+  </div>
+</motion.div>
           </motion.div>
         </div>
 

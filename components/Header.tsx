@@ -30,6 +30,7 @@ const links = [
   { href: "/team", label: "Our Team" },
   { href: "/clinics", label: "Our Clinics" },
   { href: "/faq", label: "Faq" },
+  { href: "/blogs", label: "Blogs" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -114,7 +115,7 @@ export default function Header() {
       >
         <div
           className={`mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 transition-all duration-500 sm:px-0 lg:px-0 xl:px-0 ${
-            scrolled ? "py-3" : "py-5"
+            scrolled ? "py-3" : "py-3"
           }`}
         >
           {/* Logo */}
@@ -125,15 +126,15 @@ export default function Header() {
             className="group relative flex shrink-0 items-center"
           >
             <Image
-              src="/images/rd-dental-logo.webp"
+              src="/images/RD_Dental_Care-Logo.png"
               alt="Dr. Santhosh Dental Organization - RD Dental Care and GV Dental Care"
-              width={603}
-              height={100}
+              width={200}
+              height={50}
               priority
               className={`h-auto object-contain transition-all duration-500 ${
                 scrolled
-                  ? "w-[210px] sm:w-[245px] xl:w-[270px]"
-                  : "w-[225px] sm:w-[265px] xl:w-[300px]"
+                  ? "w-[60px] sm:w-[70px] xl:w-[80px]"
+                  : "w-[70px] sm:w-[80px] xl:w-[90px]"
               }`}
             />
           </Link>
@@ -144,7 +145,7 @@ export default function Header() {
               <div key={link.href} className="group relative">
                 <Link
                   href={link.href}
-                  className="relative flex items-center gap-1.5 py-5 text-[10px] font-bold uppercase tracking-[0.13em] text-[#173657] transition-colors duration-300 hover:text-[#ad843e]"
+                  className="relative flex items-center gap-1.5 py-5 text-[11px] font-bold uppercase tracking-[0.13em] text-[#173657] transition-colors duration-300 hover:text-[#f4c947]"
                 >
                   {link.label}
 
@@ -155,7 +156,7 @@ export default function Header() {
                     />
                   )}
 
-                  <span className="absolute bottom-3 left-0 h-px w-0 bg-[#c4a05e] transition-all duration-500 group-hover:w-full" />
+                  <span className="absolute bottom-3 left-0 h-px w-0 bg-[#f4c947] transition-all duration-500 group-hover:w-full" />
                 </Link>
 
                 {/* Treatments dropdown */}
@@ -164,7 +165,7 @@ export default function Header() {
 
                     <div className="mb-7 flex items-end justify-between border-b border-[#e8dfce] pb-5">
                       <div>
-                        <span className="text-[9px] font-bold uppercase tracking-[0.3em] text-[#b18b49]">
+                        <span className="text-[9px] font-bold uppercase tracking-[0.3em] text-[#f4c947]">
                           Our expertise
                         </span>
 
@@ -175,7 +176,7 @@ export default function Header() {
 
                       <Link
                         href="/services"
-                        className="group/all flex items-center gap-2 text-[9px] font-bold uppercase tracking-[0.15em] text-[#a17b3b] hover:text-[#102b50]"
+                        className="group/all flex items-center gap-2 text-[9px] font-bold uppercase tracking-[0.15em] text-[#f4c947] hover:text-[#102b50]"
                       >
                         All treatments
                         <ArrowUpRight
@@ -192,17 +193,17 @@ export default function Header() {
                           href={item.href}
                           className="group/item flex items-center gap-4 border-b border-[#eee8dc] py-4 transition-colors hover:bg-[#f5f1e8]"
                         >
-                          <span className="text-[10px] font-medium text-[#bd9b60]">
+                          <span className="text-[10px] font-medium text-[#f4c947]">
                             {item.number}
                           </span>
 
-                          <span className="flex-1 text-[12px] font-semibold text-[#173657] transition-colors group-hover/item:text-[#a17b3b]">
+                          <span className="flex-1 text-[12px] font-semibold text-[#173657] transition-colors group-hover/item:text-[#f4c947]">
                             {item.label}
                           </span>
 
                           <ArrowUpRight
                             size={13}
-                            className="text-[#bd9b60] opacity-0 transition-all group-hover/item:translate-x-1 group-hover/item:opacity-100"
+                            className="text-[#f4c947] opacity-0 transition-all group-hover/item:translate-x-1 group-hover/item:opacity-100"
                           />
                         </Link>
                       ))}
@@ -212,7 +213,7 @@ export default function Header() {
                       <span className="text-[9px] uppercase tracking-[0.18em] text-white/70">
                         Personalised care. Confident smiles.
                       </span>
-                      <span className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#dfbf79]">
+                      <span className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#f4c947]">
                         RD Dental Care
                       </span>
                     </div>
@@ -226,7 +227,7 @@ export default function Header() {
           <div className="hidden shrink-0 items-center xl:flex">
             <Link
               href="/contact"
-              className="group relative inline-flex items-center gap-5 overflow-hidden bg-[#b38b3d] px-5 py-[17px] text-[9px] font-bold uppercase tracking-[0.16em] text-white transition-all duration-500 hover:bg-[#102b50] 2xl:px-7"
+              className="group relative inline-flex items-center gap-5 overflow-hidden bg-[#f4c947] px-5 py-[17px] text-[9px] font-bold uppercase tracking-[0.16em] text-black transition-all duration-500 hover:bg-[#102b50] 2xl:px-7"
             >
               <span className="relative z-10">
                 Book a Consultation
@@ -237,7 +238,7 @@ export default function Header() {
                 className="relative z-10 transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"
               />
 
-              <span className="absolute inset-0 -translate-x-full bg-[#d2b16d] transition-transform duration-500 group-hover:translate-x-0" />
+              <span className="absolute inset-0 -translate-x-full bg-[#f4c947] transition-transform duration-500 group-hover:translate-x-0" />
             </Link>
           </div>
 
@@ -246,7 +247,7 @@ export default function Header() {
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             onClick={() => setOpen(!open)}
-            className="grid h-12 w-12 shrink-0 place-items-center border border-[#d9cfbc] text-[#102b50] transition-colors hover:border-[#b38b3d] hover:bg-[#102b50] hover:text-white xl:hidden"
+            className="grid h-12 w-12 shrink-0 place-items-center border border-[#d9cfbc] text-[#102b50] transition-colors hover:border-[#f4c947] hover:bg-[#102b50] hover:text-white xl:hidden"
           >
             {open ? <X size={21} /> : <Menu size={21} />}
           </button>
@@ -263,8 +264,8 @@ export default function Header() {
           <nav className="px-6 pb-8 pt-4 sm:px-10">
 
             <div className="mb-6 flex items-center gap-3">
-              <span className="h-px w-8 bg-[#b38b3d]" />
-              <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#b38b3d]">
+              <span className="h-px w-8 bg-[#f4c947]" />
+              <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#f4c947]">
                 Explore RD Dental Care
               </span>
             </div>
@@ -280,7 +281,7 @@ export default function Header() {
                       {link.label}
                       <ChevronDown
                         size={16}
-                        className={`text-[#b38b3d] transition-transform duration-300 ${
+                        className={`text-[#f4c947] transition-transform duration-300 ${
                           treatmentOpen ? "rotate-180" : ""
                         }`}
                       />
@@ -297,7 +298,7 @@ export default function Header() {
                         <Link
                           href="/services"
                           onClick={closeMenu}
-                          className="block py-3 text-[10px] font-bold uppercase tracking-widest text-[#a17b3b]"
+                          className="block py-3 text-[10px] font-bold uppercase tracking-widest text-[#f4c947]"
                         >
                           All Treatments
                         </Link>
@@ -307,7 +308,7 @@ export default function Header() {
                             key={item.number}
                             href={item.href}
                             onClick={closeMenu}
-                            className="block py-2.5 text-xs text-[#173657]/75 transition-colors hover:text-[#b38b3d]"
+                            className="block py-2.5 text-xs text-[#173657]/75 transition-colors hover:text-[#f4c947]"
                           >
                             {item.label}
                           </Link>
@@ -319,10 +320,10 @@ export default function Header() {
                   <Link
                     href={link.href}
                     onClick={closeMenu}
-                    className="flex items-center justify-between border-b border-[#e9e1d2] py-4 text-[11px] font-bold uppercase tracking-[0.16em] text-[#173657] transition-colors hover:text-[#b38b3d]"
+                    className="flex items-center justify-between border-b border-[#e9e1d2] py-4 text-[11px] font-bold uppercase tracking-[0.16em] text-[#173657] transition-colors hover:text-[#f4c947]"
                   >
                     {link.label}
-                    <span className="text-[9px] font-medium text-[#bd9b60]">
+                    <span className="text-[9px] font-medium text-[#f4c947]">
                       0{index + 1}
                     </span>
                   </Link>
@@ -333,7 +334,7 @@ export default function Header() {
             <Link
               href="/contact"
               onClick={closeMenu}
-              className="mt-7 flex items-center justify-between bg-[#b38b3d] px-6 py-5 text-[10px] font-bold uppercase tracking-[0.17em] text-white transition-colors hover:bg-[#102b50]"
+              className="mt-7 flex items-center justify-between bg-[#f4c947] px-6 py-5 text-[10px] font-bold uppercase tracking-[0.17em] text-white transition-colors hover:bg-[#102b50]"
             >
               Book a Consultation
               <ArrowUpRight size={17} />
@@ -343,11 +344,11 @@ export default function Header() {
               href="tel:+919150802343"
               className="mt-5 flex items-center justify-center gap-3 py-3 text-xs font-semibold tracking-wider text-[#173657]"
             >
-              <Phone size={14} className="text-[#b38b3d]" />
+              <Phone size={14} className="text-[#f4c947]" />
               +91 91508 02343
             </a>
 
-            <p className="mt-4 text-center text-[8px] font-medium uppercase tracking-[0.25em] text-[#a38a61]">
+            <p className="mt-4 text-center text-[8px] font-medium uppercase tracking-[0.25em] text-[#f4c947]">
               Excellence in dentistry since 2008
             </p>
           </nav>
