@@ -21,23 +21,394 @@ export const services = [
   { slug: "smile-design", name: "Digital Smile Design", short: "A considered approach to planning smile improvements.", detail: "Digital smile design uses digital tools to support visualisation and communication during aesthetic treatment planning. Final recommendations depend on clinical findings.", image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85" },
   { slug: "home-care-dentistry", name: "Home Care Dentistry", short: "Professional dental care options for patients at home.", detail: "Home care dental services are designed to bring professional dental care directly to patients where a home visit is suitable and available. Contact the clinic to discuss requirements.", image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1400&q=85" }
 ];
-export const doctors = [
-  { name: "Dr. R. Santhosh Kumar", credentials: "BDS, MDS, PGDCFS., FCCD.", role: "Chief Dental Surgeon · Oral Medicine and Radiology · Cosmetic Dentist · Certified Aligner Provider", bio: "Graduated BDS in 2007 and MDS in 2014. University Gold Medalist in MDS. Member of the Indian Association of Oral Medicine and Radiology, Indian Dental Association and Academy of Cosmetic Dentistry India. Special interests include root canal treatment, cosmetic and restorative dentistry, dental laser applications, implants and digital smile design." },
-  { name: "Dr. V. Nandhini", credentials: "MDS., PhD.", role: "Periodontist & Implantologist", bio: "Graduated BDS in 2007 and MDS in 2011. Professor at Sathyabama Dental College and Hospital since 2013. Member of the Indian Periodontal Society and Indian Dental Association. Special interests include dental implantology, regenerative gum and bone surgeries, guided implant placement and dental laser applications." },
-  { name: "Dr. Mahathi Neralla", credentials: "MDS", role: "Oral and Maxillofacial Surgery and Cosmetic Surgeon", bio: "Specialist team member at RD Dental Care." },
-  { name: "Dr. Arun Murugaiyan", credentials: "MDS, FICOI (USA)", role: "Oral and Maxillofacial Surgery and Cosmetic Surgeon", bio: "Specialist team member at RD Dental Care." },
-  { name: "Dr. Shri Krishna Prasanth", credentials: "MDS", role: "Oral and Maxillofacial Surgery", bio: "Specialist team member at RD Dental Care." },
-  { name: "Dr. I. Rubashini", credentials: "BDS, PGDHM", role: "Dental Surgeon", bio: "Clinical team member at RD Dental Care." },
-  { name: "Dr. Gayathri K", credentials: "BDS, MDS", role: "Dental Surgeon", bio: "Clinical team member at RD Dental Care." },
-  { name: "Dr. A. Victor Samuel", credentials: "MDS (PhD)", role: "Pediatric and Preventive Dentistry", bio: "Specialist team member at RD Dental Care." },
-  { name: "Dr. Santham Krishnamoorthy", credentials: "MDS", role: "Pediatric and Preventive Dentistry", bio: "Specialist team member at RD Dental Care." },
-  { name: "Dr. Santhosh Prabhu T", credentials: "MDS", role: "Orthodontics & Aligners", bio: "Specialist team member at RD Dental Care." },
-  { name: "Dr. Dharshini G", credentials: "MDS", role: "Orthodontics & Aligners", bio: "Specialist team member at RD Dental Care." },
-  { name: "Dr. Priyadarshini", credentials: "BDS", role: "General Dental Surgeon", bio: "Clinical team member at RD Dental Care." },
-  { name: "Dr. Aradika", credentials: "SBDS", role: "General Dental Surgeon", bio: "Clinical team member at RD Dental Care." },
-  { name: "Dr. Kavitha V Mohan", credentials: "BDS", role: "General Dental Surgeon", bio: "Clinical team member at RD Dental Care." },
-  { name: "Dr. Swetha Dhanabalan", credentials: "BDS", role: "Restorative Dentistry", bio: "Clinical team member at RD Dental Care." },
-  { name: "Dr. Shruthi Parthasarathy", credentials: "MDS", role: "Restorative Dentistry", bio: "Clinical team member at RD Dental Care." },
-  { name: "Dr. Navaneetha Krishnan", credentials: "MD (Anaes)", role: "Anaesthetist", bio: "Clinical team member at RD Dental Care." },
-  { name: "Dr. Varshini R", credentials: "BDS (MDS)", role: "Periodontist · Gum and Bone Specialist", bio: "Clinical team member at RD Dental Care." }
+
+export type Doctor = {
+  name: string;
+  credentials: string;
+  role: string;
+  bio: string;
+  expertise: string[];
+  achievements: string[];
+  registration?: string;
+  image: string;
+};
+
+export const doctors: Doctor[] = [
+  // 1. Dr. R. Santhosh Kumar
+  {
+    name: "Dr. R. Santhosh Kumar",
+    credentials: "MDS, PDCFS, FCCD",
+    role: "Restorative Dentist & Smile Designer",
+    bio: "Tamil Nadu Dr. M.G.R. Medical University Gold Medalist in MDS (Oral Medicine & Radiology). Fellowship in Cosmetic Dentistry from the Academy of Cosmetic Dentistry India. Post Diploma in Forensics and Criminology. Certified in Digital Smile Designing and Digital Implant Workflow.",
+    expertise: [
+      "Restorative Dentistry",
+      "Digital Smile Designing",
+      "Digital Implant Workflow",
+      "Laser-Assisted TMJ Treatment",
+      "Full Mouth Rehabilitation",
+      "Orofacial Pain Management",
+    ],
+    achievements: [
+      "Tamil Nadu Dr. M.G.R. Medical University Gold Medalist – MDS",
+      "Best Smile Designer Award – Coltene",
+      "Inspiring Clinical Practitioner Jury Award – 2023, 2024 and 2025",
+      "Nominee – Icon Award in Cosmetic Dentistry 2026",
+    ],
+    registration: "DCI No. 10890",
+    image: "/images/dr-santosh.jpeg",
+  },
+
+  // 2. Dr. V. Nandhini
+  {
+    name: "Dr. V. Nandhini",
+    credentials: "MDS, PhD",
+    role: "Periodontist, Implantologist & Professor",
+    bio: "Professor at Sathyabama Dental College. Student Counsellor for Resident Doctors. Holds an MDS in Periodontology and Implantology from The Tamil Nadu Dr. M.G.R. Medical University. Specialised in advanced periodontal and implant procedures.",
+    expertise: [
+      "Laser-Assisted Gum and Bone Surgeries",
+      "Periodontal Plastic Surgery",
+      "Regenerative Surgeries",
+      "Advanced Implant Surgical Procedures",
+      "Digital Implant Protocols",
+      "Robotic Guided Surgeries",
+      "Conscious Sedation",
+      "Basic Life Support",
+    ],
+    achievements: [
+      "Icon Implantologist Award – 2026",
+      "Next Gen Periopractitioner Award – 2025",
+    ],
+    registration: "DCI No. 10851",
+    image: "/images/dr-nandhini.jpeg",
+  },
+
+  // 18. Dr. Varshini R
+  {
+    name: "Dr. Varshini R",
+    credentials: "MDS",
+    role: "Periodontist & Implantologist | Clinical Researcher",
+    bio: "Periodontist, implantologist and clinical researcher at RD Dental Care.",
+    expertise: [
+      "Periodontal Flap Surgery",
+      "Gum Surgeries",
+      "Laser-Assisted Procedures",
+      "Root Canal Treatment",
+      "Dental Crowns",
+      "Dental Implant Placement",
+      "Aligner Planning",
+    ],
+    achievements: [
+      "ICMR Research Grant – 2019",
+      "ISP Research Grant – 2024",
+      "Nominated for Iconic PG Award – 2026",
+      "Best Research Scholar – 2026",
+    ],
+    registration: "Tamil Nadu Dental Council No. 3555",
+    image: "/images/dr-varshini.jpeg",
+  },
+
+  
+  // 6. Dr. I. Rubashini
+  {
+    name: "Dr. I. Rubashini",
+    credentials: "BDS, PGDHM",
+    role: "Dental Surgeon",
+    bio: "Dental surgeon and clinical team member at RD Dental Care.",
+    expertise: [
+      "Oral Surgical Procedures",
+      "Wisdom Teeth Removal",
+      "Root Canal Treatment",
+      "Dental Crowns",
+    ],
+    achievements: [],
+    image: "/images/dr-rubashini.jpeg",
+  },
+
+    // 20. Dr. Kanimozhi
+  {
+    name: "Dr. Kanimozhi",
+    credentials: "BDS",
+    role: "General Dentist & Root Canal Specialist",
+    bio: "General dentist specialising in root canal treatment, aesthetics and cosmetic dentistry.",
+    expertise: [
+      "Root Canal Treatment",
+      "Aesthetic Dentistry",
+      "Cosmetic Dentistry",
+      "Aligners",
+      "Braces",
+    ],
+    achievements: [],
+    image: "/images/dr-kanimozi.jpeg",
+  },
+
+  // 3. Dr. Mahathi Neralla
+  {
+    name: "Dr. Mahathi Neralla",
+    credentials: "MDS",
+    role: "Oral & Maxillofacial Surgeon",
+    bio: "Specialist team member at RD Dental Care.",
+    expertise: ["Oral and Maxillofacial Surgery", "Cosmetic Surgery"],
+    achievements: [],
+    image: "/images/dr-mahathi-neralla.jpg",
+  },
+
+  // 4. Dr. Arun Murugaiyan
+  {
+    name: "Dr. Arun Murugaiyan",
+    credentials: "MDS, FICOI (USA)",
+    role: "Oral & Maxillofacial Surgeon",
+    bio: "Specialist team member at RD Dental Care.",
+    expertise: ["Oral and Maxillofacial Surgery", "Cosmetic Surgery"],
+    achievements: [],
+    image: "/images/dr-arun-murugaiyan.jpg",
+  },
+
+  // 5. Dr. Shri Krishna Prasanth
+  {
+    name: "Dr. Shri Krishna Prasanth",
+    credentials: "MDS",
+    role: "Oral & Maxillofacial Surgeon",
+    bio: "Specialist team member at RD Dental Care.",
+    expertise: ["Oral and Maxillofacial Surgery"],
+    achievements: [],
+    image: "/images/dr-shri-krishna-prasanth.jpg",
+  },
+
+
+  // 7. Dr. Gayathri K
+  {
+    name: "Dr. Gayathri K",
+    credentials: "BDS, MDS",
+    role: "Dental Surgeon",
+    bio: "Clinical team member at RD Dental Care.",
+    expertise: ["Dental Surgery"],
+    achievements: [],
+    image: "/images/dr-gayathri-k.jpg",
+  },
+
+  // 8. Dr. A. Victor Samuel
+  {
+    name: "Dr. A. Victor Samuel",
+    credentials: "MDS (PhD)",
+    role: "Pediatric & Preventive Dentist",
+    bio: "Specialist team member at RD Dental Care.",
+    expertise: ["Pediatric Dentistry", "Preventive Dentistry"],
+    achievements: [],
+    image: "/images/dr-a-victor-samuel.jpg",
+  },
+
+  // 9. Dr. Santham Krishnamoorthy
+  {
+    name: "Dr. Santham Krishnamoorthy",
+    credentials: "MDS",
+    role: "Pediatric & Preventive Dentist",
+    bio: "Specialist team member at RD Dental Care.",
+    expertise: ["Pediatric Dentistry", "Preventive Dentistry"],
+    achievements: [],
+    image: "/images/dr-santham-krishnamoorthy.jpg",
+  },
+
+  // 10. Dr. Santhosh Prabhu T
+  {
+    name: "Dr. Santhosh Prabhu T",
+    credentials: "MDS",
+    role: "Orthodontist & Aligner Specialist",
+    bio: "Specialist team member at RD Dental Care.",
+    expertise: ["Orthodontics", "Dental Aligners"],
+    achievements: [],
+    image: "/images/dr-santhosh-prabhu-t.jpg",
+  },
+
+  // 11. Dr. Dharshini G
+  {
+    name: "Dr. Dharshini G",
+    credentials: "MDS",
+    role: "Orthodontist & Aligner Specialist",
+    bio: "Specialist team member at RD Dental Care.",
+    expertise: [
+      "Invisalign",
+      "Orthodontic Braces for Teens and Adults",
+      "Orthognathic Surgery",
+      "Functional Appliances",
+    ],
+    achievements: [],
+    image: "/images/dr-dharshini-g.jpg",
+  },
+
+  // 12. Dr. Priyadarshini
+  {
+    name: "Dr. Priyadarshini",
+    credentials: "BDS",
+    role: "General Dental Surgeon",
+    bio: "Clinical team member at RD Dental Care.",
+    expertise: ["General Dentistry"],
+    achievements: [],
+    image: "/images/dr-priyadarshini.jpg",
+  },
+
+  // 13. Dr. Aradika
+  {
+    name: "Dr. Aradika",
+    credentials: "SBDS",
+    role: "General Dental Surgeon",
+    bio: "Clinical team member at RD Dental Care.",
+    expertise: ["General Dentistry"],
+    achievements: [],
+    image: "/images/dr-aradika.jpg",
+  },
+
+  // 14. Dr. Kavitha V Mohan
+  {
+    name: "Dr. Kavitha V Mohan",
+    credentials: "BDS",
+    role: "General Dental Surgeon",
+    bio: "Clinical team member at RD Dental Care.",
+    expertise: ["General Dentistry"],
+    achievements: [],
+    image: "/images/dr-kavitha-v-mohan.jpg",
+  },
+
+  // 15. Dr. Swetha Dhanabalan
+  {
+    name: "Dr. Swetha Dhanabalan",
+    credentials: "BDS",
+    role: "Restorative Dentist",
+    bio: "Clinical team member at RD Dental Care.",
+    expertise: ["Restorative Dentistry"],
+    achievements: [],
+    image: "/images/dr-swetha-dhanabalan.jpg",
+  },
+
+  // 16. Dr. Shruthi Parthasarathy
+  {
+    name: "Dr. Shruthi Parthasarathy",
+    credentials: "MDS",
+    role: "Oral Medicine & Radiologist",
+    bio: "Specialised in CBCT interpretation, implant planning, airway analysis and sleep apnoea assessment.",
+    expertise: [
+      "CBCT Interpretation",
+      "Implant Planning",
+      "Airway Analysis",
+      "Sleep Apnoea Assessment",
+    ],
+    achievements: [],
+    image: "/images/dr-shruthi-parthasarathy.jpg",
+  },
+
+  // 17. Dr. Navaneetha Krishnan
+  {
+    name: "Dr. Navaneetha Krishnan",
+    credentials: "MD (Anaes)",
+    role: "Anaesthetist",
+    bio: "Clinical team member at RD Dental Care.",
+    expertise: ["Anaesthesia"],
+    achievements: [],
+    image: "/images/dr-navaneetha-krishnan.jpg",
+  },
+
+  
+
+  // 19. Dr. Anvitha
+  {
+    name: "Dr. Anvitha",
+    credentials: "MDS",
+    role: "Endodontist & Conservative Dentist",
+    bio: "Specialised in crowns, laminates, veneers and full mouth rehabilitation.",
+    expertise: [
+      "Endodontics",
+      "Conservative Dentistry",
+      "Crowns",
+      "Laminates and Veneers",
+      "Full Mouth Rehabilitation",
+    ],
+    achievements: [],
+    image: "/images/dr-anvitha.jpg",
+  },
+
+
+
+  // 21. Dr. Jayanthi
+  {
+    name: "Dr. Jayanthi",
+    credentials: "BDS",
+    role: "Dental Surgeon",
+    bio: "Dental surgeon trained in oral surgical procedures, root canal treatment and dental crowns.",
+    expertise: [
+      "Oral Surgical Procedures",
+      "Root Canal Treatment",
+      "Dental Crowns",
+    ],
+    achievements: [],
+    image: "/images/dr-jayanthi.jpg",
+  },
+
+  // 22. Dr. Pavithra
+  {
+    name: "Dr. Pavithra",
+    credentials: "BDS, Fellowship in General Dentistry (Delhi)",
+    role: "Dental Surgeon & Restorative Dentist",
+    bio: "Dental surgeon and restorative dentist at RD Dental Care.",
+    expertise: ["General Dentistry", "Restorative Dentistry"],
+    achievements: [],
+    image: "/images/dr-pavithra.jpg",
+  },
+
+  // 23. Dr. Naznin
+  {
+    name: "Dr. Naznin",
+    credentials: "BDS, FICOI",
+    role: "General Dentist & Implantology Fellow",
+    bio: "General dentist and Fellow of the International Congress of Oral Implantologists. Trained in root canal treatment.",
+    expertise: [
+      "General Dentistry",
+      "Implantology",
+      "Root Canal Treatment",
+    ],
+    achievements: [],
+    image: "/images/dr-naznin.jpg",
+  },
+
+  // 24. Dr. Manisha
+  {
+    name: "Dr. Manisha",
+    credentials: "MDS",
+    role: "Oral & Maxillofacial Surgeon",
+    bio: "Oral and maxillofacial surgeon specialising in wisdom teeth removal.",
+    expertise: [
+      "Oral and Maxillofacial Surgery",
+      "Wisdom Teeth Removal",
+    ],
+    achievements: [],
+    image: "/images/dr-manisha.jpg",
+  },
+
+  // 25. Dr. Srikumar
+  {
+    name: "Dr. Srikumar",
+    credentials: "MDS",
+    role: "Consultant Oral & Maxillofacial Surgeon",
+    bio: "Consultant oral and maxillofacial surgeon specialising in wisdom teeth and dental implants.",
+    expertise: [
+      "Oral and Maxillofacial Surgery",
+      "Wisdom Teeth Removal",
+      "Dental Implants",
+    ],
+    achievements: [],
+    image: "/images/dr-srikumar.jpg",
+  },
+
+  // 26. Dr. Vaishnavi
+  {
+    name: "Dr. Vaishnavi",
+    credentials: "MDS",
+    role: "Consultant Pediatric Dentist",
+    bio: "Consultant pediatric dentist specialising in conscious sedation procedures.",
+    expertise: [
+      "Pediatric Dentistry",
+      "Conscious Sedation Procedures",
+    ],
+    achievements: [],
+    image: "/images/dr-vaishnavi.jpg",
+  },
 ];
+

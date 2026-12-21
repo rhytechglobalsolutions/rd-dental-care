@@ -1,36 +1,40 @@
+
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
   ArrowUpRight,
   Award,
   Heart,
-  MoveUpRight,
   Sparkles,
   Stethoscope,
+  GraduationCap,
+  BadgeCheck,
 } from "lucide-react";
 
 import { doctors } from "@/lib/site";
 import CTA from "@/components/CTA";
 
 export const metadata: Metadata = {
-  title: "Meet Our Dental Team | RD Dental Care Chennai",
+  title: "Our Dental Specialists & Doctors | RD Dental Care Chennai",
   description:
-    "Meet the dental professionals and clinicians associated with RD Dental Care in Chennai. Discover our team's clinical roles, qualifications and approach to patient care.",
+    "Meet the dental doctors and specialists at RD Dental Care, Chennai. Explore their qualifications, clinical expertise, professional achievements and individual profiles.",
   alternates: {
-    canonical: "https://www.prodentist.in/team/",
+    canonical: "https://www.rddentalcare.com/team",
   },
   openGraph: {
-    title: "Our Dental Team | RD Dental Care",
+    title: "Meet Our Dental Doctors | RD Dental Care Chennai",
     description:
-      "Get to know the dental professionals and clinicians associated with RD Dental Care, Chennai.",
-    url: "https://www.prodentist.in/team/",
+      "Discover the dental professionals, specialist expertise and clinical team associated with RD Dental Care in Chennai.",
+    url: "https://www.rddentalcare.com/team",
     type: "website",
   },
 };
 
 function getInitials(name: string) {
   return name
+    .replace(/^Dr\.?\s*/i, "")
     .trim()
     .split(/\s+/)
     .slice(0, 2)
@@ -39,12 +43,20 @@ function getInitials(name: string) {
     .toUpperCase();
 }
 
+function getDoctorSlug(name: string) {
+  return name
+    .toLowerCase()
+    .replace(/^dr\.?\s*/, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
 export default function Team() {
   return (
     <main className="overflow-hidden bg-[#fbfaf7] text-[#102b50]">
+
       {/* HERO */}
       <section className="relative flex min-h-[690px] items-end overflow-hidden bg-[#071a32] md:min-h-[790px]">
-        {/* Background atmosphere */}
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_78%_30%,rgba(183,145,77,0.17),transparent_42%)]" />
 
         <div className="absolute -right-36 top-12 h-[600px] w-[600px] rounded-full border border-white/[0.07]" />
@@ -73,10 +85,10 @@ export default function Team() {
               </h1>
 
               <p className="mt-9 max-w-2xl text-sm leading-8 text-white/60 md:text-base md:leading-9">
-                Behind every confident smile is a team of people who listen,
-                understand and care. Get to know the dental professionals
-                associated with RD Dental Care and the clinical disciplines
-                that shape our approach to dentistry.
+                Behind every confident smile is a team of professionals who
+                listen, understand and care. Discover the qualifications,
+                clinical expertise and professional achievements of the
+                dental team associated with RD Dental Care.
               </p>
 
               <div className="mt-11 flex flex-wrap gap-4">
@@ -100,7 +112,7 @@ export default function Team() {
               </div>
             </div>
 
-            {/* Editorial side panel */}
+            {/* EDITORIAL SIDE PANEL */}
             <div className="hidden border-l border-white/15 pb-2 pl-9 lg:block">
               <span className="text-[10px] font-semibold uppercase tracking-[0.28em] text-[#dfbf79]">
                 Our philosophy
@@ -108,10 +120,7 @@ export default function Team() {
 
               <p className="mt-6 text-2xl font-light leading-[1.5] text-white/90">
                 Dentistry is not just about teeth.
-                <span className="text-[#dfbf79]">
-                  {" "}
-                  It is about people.
-                </span>
+                <span className="text-[#dfbf79]"> It is about people.</span>
               </p>
 
               <div className="mt-9 flex items-center gap-3 text-white/45">
@@ -123,7 +132,7 @@ export default function Team() {
             </div>
           </div>
 
-          {/* Bottom information strip */}
+          {/* BOTTOM INFORMATION STRIP */}
           <div className="mt-24 grid grid-cols-2 border-t border-white/15 pt-7 md:grid-cols-3">
             <div className="pr-5">
               <p className="text-[10px] uppercase tracking-[0.22em] text-white/40">
@@ -167,8 +176,7 @@ export default function Team() {
             <h2 className="mt-7 text-4xl font-medium leading-[1.13] tracking-[-0.05em] md:text-5xl">
               Knowledge with a
               <span className="font-light italic text-[#a47d38]">
-                {" "}
-                human touch.
+                {" "}human touch.
               </span>
             </h2>
           </div>
@@ -181,11 +189,10 @@ export default function Team() {
             </p>
 
             <p className="mt-6 text-sm leading-8 text-[#102b50]/55">
-              Our clinician profiles introduce the professionals, clinical
-              roles and areas of practice associated with RD Dental Care.
-              Whether you are exploring restorative care, cosmetic treatment
-              or another dental concern, the first step is a conversation
-              about your individual needs.
+              Explore the professional qualifications, clinical interests,
+              areas of expertise and achievements of our clinicians. Each
+              profile offers an introduction to the professional background
+              and services associated with the respective doctor.
             </p>
           </div>
         </div>
@@ -197,6 +204,8 @@ export default function Team() {
         className="relative bg-[#f1eee7] py-18 md:py-32"
       >
         <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20">
+
+          {/* SECTION HEADER */}
           <div className="flex flex-col justify-between gap-8 border-b border-[#102b50]/15 pb-12 md:flex-row md:items-end">
             <div className="max-w-2xl">
               <span className="flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.3em] text-[#a47d38]">
@@ -213,8 +222,8 @@ export default function Team() {
               </h2>
 
               <p className="mt-6 max-w-xl text-sm leading-8 text-[#102b50]/55">
-                Get to know the dental professionals and their respective
-                clinical roles.
+                Discover the qualifications, specialisations and professional
+                experience of our dental clinicians.
               </p>
             </div>
 
@@ -222,6 +231,7 @@ export default function Team() {
               <div className="flex h-12 w-12 items-center justify-center rounded-full border border-[#b38b3d]/40 text-[#a47d38]">
                 <Stethoscope size={20} />
               </div>
+
               <div>
                 <p className="text-2xl font-medium tabular-nums">
                   {String(doctors.length).padStart(2, "0")}
@@ -235,77 +245,168 @@ export default function Team() {
 
           {/* DOCTOR CARDS */}
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {doctors.map((doctor, index) => (
-              <article
-                key={doctor.name}
-                className="group relative flex flex-col overflow-hidden border border-[#102b50]/10 bg-[#fbfaf7] transition-all duration-500 hover:-translate-y-2 hover:border-[#b38b3d]/60 hover:shadow-[0_24px_65px_rgba(16,43,80,0.09)]"
-              >
-                {/* Card image / portrait placeholder */}
-                <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#e9e4d9]">
-                  <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(183,145,77,0.18),transparent_65%)]" />
+            {doctors.map((doctor, index) => {
+              const doctorSlug = getDoctorSlug(doctor.name);
 
-                  <div className="absolute inset-5 border border-[#102b50]/10 transition-all duration-500 group-hover:inset-3 group-hover:border-[#b38b3d]/40" />
+              return (
+                <article
+                  key={doctor.name}
+                  className="group relative flex flex-col overflow-hidden border border-[#102b50]/10 bg-[#fbfaf7] transition-all duration-500 hover:-translate-y-2 hover:border-[#b38b3d]/60 hover:shadow-[0_24px_65px_rgba(16,43,80,0.09)]"
+                >
+                  {/* DOCTOR PHOTOGRAPH */}
+                  <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#e9e4d9]">
+                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(183,145,77,0.18),transparent_65%)]" />
 
-                  <div className="relative flex h-32 w-32 items-center justify-center rounded-full border border-[#b38b3d]/40 bg-[#fbfaf7]/80 text-4xl font-light tracking-widest text-[#a47d38] shadow-[0_10px_40px_rgba(16,43,80,0.06)] transition duration-500 group-hover:scale-105 md:h-36 md:w-36">
-                    {getInitials(doctor.name)}
-                  </div>
+                    {doctor.image ? (
+                      <Image
+                        src={doctor.image}
+                        alt={`${doctor.name} - Dental professional at RD Dental Care`}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                      />
+                    ) : (
+                      <div className="relative z-[1] flex h-32 w-32 items-center justify-center rounded-full border border-[#b38b3d]/40 bg-[#fbfaf7]/80 text-4xl font-light tracking-widest text-[#a47d38] shadow-[0_10px_40px_rgba(16,43,80,0.06)] transition duration-500 group-hover:scale-105 md:h-36 md:w-36">
+                        {getInitials(doctor.name)}
+                      </div>
+                    )}
 
-                  <div className="absolute left-8 top-8 text-[9px] font-bold tracking-[0.2em] text-[#102b50]/45">
-                    RD DENTAL CARE
-                  </div>
+                    <div className="pointer-events-none absolute inset-5 z-[2] border border-[#102b50]/10 transition-all duration-500 group-hover:inset-3 group-hover:border-[#b38b3d]/50" />
 
-                  <span className="absolute bottom-8 right-8 text-[10px] tracking-[0.2em] text-[#a47d38]">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                </div>
+                    <div className="absolute left-8 top-8 z-[3] text-[9px] font-bold tracking-[0.2em] text-[#102b50]/70">
+                      RD DENTAL CARE
+                    </div>
 
-                {/* Card information */}
-                <div className="flex flex-1 flex-col p-7 md:p-9">
-                  <div className="flex items-center gap-2 text-[9px] font-bold uppercase tracking-[0.23em] text-[#a47d38]">
-                    <span className="h-px w-6 bg-[#d7b56d]" />
-                    Clinical professional
-                  </div>
-
-                  <h3 className="mt-5 text-2xl font-semibold leading-tight tracking-[-0.04em] text-[#102b50] md:text-[27px]">
-                    {doctor.name}
-                  </h3>
-
-                  <p className="mt-3 text-xs font-semibold leading-6 text-[#a47d38]">
-                    {doctor.credentials}
-                  </p>
-
-                  <div className="my-6 h-px w-full bg-[#102b50]/10" />
-
-                  <div className="flex items-start gap-3">
-                    <Award
-                      size={17}
-                      className="mt-0.5 shrink-0 text-[#b38b3d]"
-                    />
-                    <p className="text-xs font-semibold leading-6 text-[#344c6a]">
-                      {doctor.role}
-                    </p>
-                  </div>
-
-                  <p className="mt-5 flex-1 text-sm leading-7 text-[#738093]">
-                    {doctor.bio}
-                  </p>
-
-                  <div className="mt-8 flex items-center justify-between border-t border-[#102b50]/10 pt-6">
-                    <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#102b50]/45">
-                      RD Dental Care
+                    <span className="absolute bottom-8 right-8 z-[3] text-[10px] tracking-[0.2em] text-[#a47d38]">
+                      {String(index + 1).padStart(2, "0")}
                     </span>
-
-                    <Link
-                      href="/contact"
-                      aria-label={`Enquire about an appointment with ${doctor.name}`}
-                      className="flex h-10 w-10 items-center justify-center rounded-full border border-[#b38b3d]/40 text-[#a47d38] transition duration-300 group-hover:border-[#102b50] group-hover:bg-[#102b50] group-hover:text-white"
-                    >
-                      <ArrowUpRight size={17} />
-                    </Link>
                   </div>
-                </div>
-              </article>
-            ))}
+
+                  {/* CARD INFORMATION */}
+                  <div className="flex flex-1 flex-col p-7 md:p-9">
+                    <div className="flex items-center gap-2 text-[9px] font-bold uppercase tracking-[0.23em] text-[#a47d38]">
+                      <span className="h-px w-6 bg-[#d7b56d]" />
+                      Clinical professional
+                    </div>
+
+                    <h3 className="mt-5 text-2xl font-semibold leading-tight tracking-[-0.04em] text-[#102b50] md:text-[27px]">
+                      {doctor.name}
+                    </h3>
+
+                    <p className="mt-3 text-xs font-semibold leading-6 text-[#a47d38]">
+                      {doctor.credentials}
+                    </p>
+
+                    <div className="my-6 h-px w-full bg-[#102b50]/10" />
+
+                    {/* PROFESSIONAL ROLE */}
+                    <div className="flex items-start gap-3">
+                      <Award
+                        size={17}
+                        className="mt-0.5 shrink-0 text-[#b38b3d]"
+                      />
+                      <p className="text-xs font-semibold leading-6 text-[#344c6a]">
+                        {doctor.role}
+                      </p>
+                    </div>
+
+                    {/* BIOGRAPHY */}
+                    <p className="mt-5 text-sm leading-7 text-[#738093]">
+                      {doctor.bio}
+                    </p>
+
+                    {/* CLINICAL EXPERTISE */}
+                    {/* {doctor.expertise?.length > 0 && (
+                      <div className="mt-7">
+                        <p className="flex items-center gap-2 text-[9px] font-bold uppercase tracking-[0.2em] text-[#a47d38]">
+                          <Stethoscope size={14} />
+                          Clinical expertise
+                        </p>
+
+                        <div className="mt-4 flex flex-wrap gap-2">
+                          {doctor.expertise.slice(0, 4).map((item) => (
+                            <span
+                              key={item}
+                              className="border border-[#102b50]/10 bg-white px-3 py-2 text-[10px] leading-4 text-[#344c6a]"
+                            >
+                              {item}
+                            </span>
+                          ))}
+                        </div>
+
+                        {doctor.expertise.length > 4 && (
+                          <p className="mt-3 text-[10px] text-[#a47d38]">
+                            +{doctor.expertise.length - 4} more areas of expertise
+                          </p>
+                        )}
+                      </div>
+                    )} */}
+
+                    {/* ACHIEVEMENTS */}
+                    {/* {doctor.achievements?.length > 0 && (
+                      <div className="mt-7 border-t border-[#102b50]/10 pt-6">
+                        <p className="flex items-center gap-2 text-[9px] font-bold uppercase tracking-[0.2em] text-[#a47d38]">
+                          <Sparkles size={14} />
+                          Awards & achievements
+                        </p>
+
+                        <ul className="mt-4 space-y-3">
+                          {doctor.achievements.slice(0, 3).map((item) => (
+                            <li
+                              key={item}
+                              className="flex items-start gap-2 text-xs leading-6 text-[#738093]"
+                            >
+                              <BadgeCheck
+                                size={14}
+                                className="mt-1 shrink-0 text-[#b38b3d]"
+                              />
+                              <span>{item}</span>
+                            </li>
+                          ))}
+                        </ul>
+
+                        {doctor.achievements.length > 3 && (
+                          <p className="mt-3 text-[10px] text-[#a47d38]">
+                            +{doctor.achievements.length - 3} more achievements
+                          </p>
+                        )}
+                      </div>
+                    )} */}
+
+                    {/* REGISTRATION */}
+                    {/* {doctor.registration && (
+                      <div className="mt-6 border-t border-[#102b50]/10 pt-5">
+                        <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-[#102b50]/45">
+                          Professional registration
+                        </p>
+                        <p className="mt-2 text-xs font-medium text-[#344c6a]">
+                          {doctor.registration}
+                        </p>
+                      </div>
+                    )} */}
+
+                    {/* PROFILE LINK */}
+                    <div className="mt-auto flex items-center justify-between border-t border-[#102b50]/10 pt-6 mt-8">
+                      <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#102b50]/45">
+                        RD Dental Care
+                      </span>
+
+                      <Link
+                        href={`/doctors/${doctorSlug}`}
+                        aria-label={`View professional profile of ${doctor.name}`}
+                        className="group/profile inline-flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.16em] text-[#a47d38] transition-colors hover:text-[#102b50]"
+                      >
+                        View Profile
+
+                        <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[#b38b3d]/40 transition-all duration-300 group-hover/profile:border-[#102b50] group-hover/profile:bg-[#102b50] group-hover/profile:text-white">
+                          <ArrowUpRight size={16} />
+                        </span>
+                      </Link>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
           </div>
 
           {doctors.length === 0 && (
@@ -319,7 +420,7 @@ export default function Team() {
       </section>
 
       {/* CARE PHILOSOPHY */}
-      <section className="relative overflow-hidden bg-[#102b50] py-18 text-white md:py-32">
+      <section className="relative overflow-hidden bg-[#102b50] py-18 text-white">
         <div className="absolute -left-40 -top-40 h-[500px] w-[500px] rounded-full border border-white/[0.06]" />
         <div className="absolute -left-20 -top-20 h-[340px] w-[340px] rounded-full border border-[#d7b56d]/15" />
 
@@ -351,7 +452,9 @@ export default function Team() {
 
             <div className="border-t border-white/20 pt-7">
               <Sparkles className="text-[#dfbf79]" size={24} />
-              <h3 className="mt-6 text-xl font-semibold">Individual attention</h3>
+              <h3 className="mt-6 text-xl font-semibold">
+                Individual attention
+              </h3>
               <p className="mt-4 text-sm leading-7 text-white/55">
                 Your dental condition, preferences and treatment requirements
                 deserve individual consideration.
@@ -360,7 +463,9 @@ export default function Team() {
 
             <div className="border-t border-white/20 pt-7">
               <Stethoscope className="text-[#dfbf79]" size={24} />
-              <h3 className="mt-6 text-xl font-semibold">Clinical understanding</h3>
+              <h3 className="mt-6 text-xl font-semibold">
+                Clinical understanding
+              </h3>
               <p className="mt-4 text-sm leading-7 text-white/55">
                 A clear diagnosis and informed discussion help you understand
                 the treatment options available.
@@ -369,7 +474,9 @@ export default function Team() {
 
             <div className="border-t border-white/20 pt-7">
               <Award className="text-[#dfbf79]" size={24} />
-              <h3 className="mt-6 text-xl font-semibold">Responsible care</h3>
+              <h3 className="mt-6 text-xl font-semibold">
+                Responsible care
+              </h3>
               <p className="mt-4 text-sm leading-7 text-white/55">
                 Treatment recommendations should be based on your clinical
                 needs, suitability and oral health.
@@ -392,7 +499,8 @@ export default function Team() {
 
           <p className="mx-auto mt-7 max-w-2xl text-sm leading-8 text-[#102b50]/60">
             Have a dental concern or looking for a consultation? Connect with
-            the RD Dental Care team to discuss your needs and arrange your visit.
+            the RD Dental Care team to discuss your needs and arrange your
+            visit.
           </p>
 
           <div className="mt-10 flex flex-wrap justify-center gap-4">
