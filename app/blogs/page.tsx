@@ -47,7 +47,7 @@ export const metadata = {
     canonical: "https://rddentalcare.com/blogs",
   },
   openGraph: {
-    title: "The RD Dental Journal | RD Dental Care",
+    title: "The RD Dental Journal ",
     description:
       "Thoughtful dental insights, treatment guides and perspectives from RD Dental Care.",
     url: "https://rddentalcare.com/blogs",

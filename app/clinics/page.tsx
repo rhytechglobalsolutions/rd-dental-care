@@ -16,17 +16,17 @@ import { clinics } from "@/lib/site";
 import CTA from "@/components/CTA";
 
 export const metadata: Metadata = {
-  title: "Our Dental Clinics in Chennai | RD Dental Care",
+  title: "Our Dental Clinics in Chennai ",
   description:
     "Explore RD Dental Care and GV Dental Care clinic locations in Kodambakkam, Perambur, Rangarajapuram and Guindy, Chennai. Find branch addresses and contact details.",
   alternates: {
-    canonical: "https://www.prodentist.in/clinics/",
+    canonical: "https://www.rddentalcare.com/clinics/",
   },
   openGraph: {
-    title: "Find Your Nearest Dental Clinic | RD Dental Care Chennai",
+    title: "Find Your Nearest Dental Clinic",
     description:
       "Discover our dental clinic locations across Chennai. Find addresses, contact details and directions to your preferred RD Dental Care or GV Dental Care branch.",
-    url: "https://www.prodentist.in/clinics/",
+    url: "https://www.rddentalcare.com/clinics/",
     type: "website",
   },
 };

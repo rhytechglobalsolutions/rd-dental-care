@@ -17,14 +17,14 @@ import { doctors } from "@/lib/site";
 import CTA from "@/components/CTA";
 
 export const metadata: Metadata = {
-  title: "Our Dental Specialists & Doctors | RD Dental Care Chennai",
+  title: "Our Dental Specialists & Doctors",
   description:
     "Meet the dental doctors and specialists at RD Dental Care, Chennai. Explore their qualifications, clinical expertise, professional achievements and individual profiles.",
   alternates: {
     canonical: "https://www.rddentalcare.com/team",
   },
   openGraph: {
-    title: "Meet Our Dental Doctors | RD Dental Care Chennai",
+    title: "Meet Our Dental Doctors",
     description:
       "Discover the dental professionals, specialist expertise and clinical team associated with RD Dental Care in Chennai.",
     url: "https://www.rddentalcare.com/team",

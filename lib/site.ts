@@ -1,24 +1,24 @@
 export const clinics = [
   { name: "RD Dental Care and Implant Centre", branch: "Kodambakkam Branch", address: "Shop No.10, Ground Floor, Udayam Apartments, Station View Road, Taylor Estate, Kodambakkam, Chennai – 600 024.", phones: ["044 2372 7900", "+91 91508 02343"], email: "rddentalcare@gmail.com", whatsapp: "+919150802343" },
   { name: "GV Dental Care and Implant Centre", branch: "Perambur Branch", address: "No.34, Ram Nagar 1st Main Road, Peravallur, Perambur, Chennai – 600 082. (Near Don Bosco School)", phones: ["044 4217 3286", "+91 96772 45465"], email: "gvdentalcare.perambur@gmail.com", whatsapp: "+919677245465" },
-  { name: "RD Dental Care", branch: "Rangarajapuram Branch", address: "No.2 24, 1st Floor, Rangarajapuram Main Road, Nagarjuna Nagar, Kodambakkam, Chennai – 600 024.", phones: ["044 3563 1152", "+91 79046 64572"], email: "rddentalcare@gmail.com", whatsapp: "+917904664572" },
+  { name: "RD Dental Care", branch: "Rangarajapuram Branch", address: "2, corporation colony main road, rangarajapuram, chennai 600024", phones: ["044 3563 1152", "+91 79046 64572"], email: "rddentalcare@gmail.com", whatsapp: "+917904664572" },
   { name: "RD Dental Care", branch: "Guindy Branch", address: "Rajni Enclave G1 flat, 18/38, Five Furlong Road, Maduvinkarai, Guindy, Chennai, Tamil Nadu – 600 032.", phones: ["+91 94449 44482"], email: "rddentalcare@gmail.com", whatsapp: "+919655151839" }
 ];
 export const services = [
-  { slug: "dental-implants", name: "Dental Implants", short: "A reliable way to replace missing teeth and restore everyday confidence.", detail: "Dental implants are titanium biomaterials that replace the root portion of a missing tooth. They are planned to support a natural-looking and functional tooth replacement.", image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "laser-dentistry", name: "Laser Dentistry", short: "Modern laser-assisted care for selected dental procedures.", detail: "Laser dentistry uses focused light energy in selected dental procedures. Treatment suitability is assessed individually after a clinical examination.", image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "cosmetic-dentistry", name: "Cosmetic Dentistry", short: "Thoughtful smile enhancements designed around your features.", detail: "Cosmetic dentistry focuses on improving the appearance of your smile through personalised treatment planning and appropriate restorative or aesthetic procedures.", image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "digital-dentistry", name: "Digital Dentistry", short: "Digital and computer-controlled tools supporting modern dental care.", detail: "Digital dentistry uses digital technologies and computer-controlled components to support diagnosis, planning and selected dental procedures.", image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "root-canal-treatment", name: "Root Canal Treatment", short: "Care focused on treating infection and preserving natural teeth.", detail: "Root canal treatment is used to manage infection or inflammation within a tooth and help preserve the natural tooth where clinically appropriate.", image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "teeth-whitening", name: "Teeth Whitening", short: "A brighter smile with professional assessment and guidance.", detail: "Professional teeth whitening may help reduce selected types of tooth discolouration. A dental assessment helps determine suitability and expected results.", image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "veneers", name: "Dental Veneers", short: "Customised coverings to refine the appearance of selected teeth.", detail: "Dental veneers are thin custom-made coverings placed on the front surface of teeth to address selected aesthetic concerns after a detailed assessment.", image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1400&q=85" },
+  { slug: "dental-implants", name: "Dental Implants", short: "A reliable way to replace missing teeth and restore everyday confidence.", detail: "Dental implants are titanium biomaterials that replace the root portion of a missing tooth. They are planned to support a natural-looking and functional tooth replacement.", image: "/images/Dental Implants.webp" },
+  { slug: "laser-dentistry", name: "Laser Dentistry", short: "Modern laser-assisted care for selected dental procedures.", detail: "Laser dentistry uses focused light energy in selected dental procedures. Treatment suitability is assessed individually after a clinical examination.", image: "/images/dental laser.jpg" },
+  { slug: "cosmetic-dentistry", name: "Cosmetic Dentistry", short: "Thoughtful smile enhancements designed around your features.", detail: "Cosmetic dentistry focuses on improving the appearance of your smile through personalised treatment planning and appropriate restorative or aesthetic procedures.", image: "/images/cosmetic dentistry.webp" },
+  { slug: "digital-dentistry", name: "Digital Dentistry", short: "Digital and computer-controlled tools supporting modern dental care.", detail: "Digital dentistry uses digital technologies and computer-controlled components to support diagnosis, planning and selected dental procedures.", image: "/images/digital dentistry.jpg" },
+  { slug: "root-canal-treatment", name: "Root Canal Treatment", short: "Care focused on treating infection and preserving natural teeth.", detail: "Root canal treatment is used to manage infection or inflammation within a tooth and help preserve the natural tooth where clinically appropriate.", image: "/images/root-canal-treatment.webp" },
+  { slug: "teeth-whitening", name: "Teeth Whitening", short: "A brighter smile with professional assessment and guidance.", detail: "Professional teeth whitening may help reduce selected types of tooth discolouration. A dental assessment helps determine suitability and expected results.", image: "/images/teeth whitening.webp" },
+  { slug: "veneers", name: "Dental Veneers", short: "Customised coverings to refine the appearance of selected teeth.", detail: "Dental veneers are thin custom-made coverings placed on the front surface of teeth to address selected aesthetic concerns after a detailed assessment.", image: "/images/dental-veeners.webp" },
   { slug: "clear-aligners", name: "Clear Aligners", short: "A discreet orthodontic option for suitable alignment needs.", detail: "Clear aligners are removable transparent trays used to move teeth in planned stages. Suitability and treatment duration depend on the individual case.", image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "orthodontics", name: "Orthodontics", short: "Assessment and treatment planning for tooth and bite alignment.", detail: "Orthodontic care addresses the alignment of teeth and jaws. Treatment options are recommended after evaluating bite, oral health and individual goals.", image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "oral-surgery", name: "Oral Surgery", short: "Specialist-led surgical care for a range of oral conditions.", detail: "Oral surgery includes procedures involving the teeth, gums, jaw and surrounding oral structures. Your clinician will explain the recommended approach and aftercare.", image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "gum-treatment", name: "Gum Treatment", short: "Care for gum health and supporting oral structures.", detail: "Periodontal care focuses on the prevention, diagnosis and management of gum conditions and the tissues that support teeth.", image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "pediatric-dentistry", name: "Pediatric Dentistry", short: "Dental care shaped around children and developing smiles.", detail: "Pediatric dentistry focuses on preventive and restorative oral healthcare for infants, children and adolescents in an age-appropriate setting.", image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "restorative-dentistry", name: "Restorative Dentistry", short: "Restoring tooth structure, comfort and everyday function.", detail: "Restorative dentistry aims to repair or replace damaged tooth structure and support oral function using treatment options selected for each patient.", image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1400&q=85" },
-  { slug: "smile-design", name: "Digital Smile Design", short: "A considered approach to planning smile improvements.", detail: "Digital smile design uses digital tools to support visualisation and communication during aesthetic treatment planning. Final recommendations depend on clinical findings.", image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85" },
+  { slug: "orthodontics", name: "Orthodontics", short: "Assessment and treatment planning for tooth and bite alignment.", detail: "Orthodontic care addresses the alignment of teeth and jaws. Treatment options are recommended after evaluating bite, oral health and individual goals.", image: "/images/orthodontic braces.jpg" },
+  { slug: "oral-surgery", name: "Oral Surgery", short: "Specialist-led surgical care for a range of oral conditions.", detail: "Oral surgery includes procedures involving the teeth, gums, jaw and surrounding oral structures. Your clinician will explain the recommended approach and aftercare.", image: "/images/oral-surgery.webp" },
+  { slug: "gum-treatment", name: "Gum Treatment", short: "Care for gum health and supporting oral structures.", detail: "Periodontal care focuses on the prevention, diagnosis and management of gum conditions and the tissues that support teeth.", image: "/images/gums treatment.jpg" },
+  { slug: "pediatric-dentistry", name: "Pediatric Dentistry", short: "Dental care shaped around children and developing smiles.", detail: "Pediatric dentistry focuses on preventive and restorative oral healthcare for infants, children and adolescents in an age-appropriate setting.", image: "/images/pediatric dentistry.jpg" },
+  { slug: "restorative-dentistry", name: "Restorative Dentistry", short: "Restoring tooth structure, comfort and everyday function.", detail: "Restorative dentistry aims to repair or replace damaged tooth structure and support oral function using treatment options selected for each patient.", image: "/images/restorative dentistry.jpg" },
+  { slug: "smile-design", name: "Digital Smile Design", short: "A considered approach to planning smile improvements.", detail: "Digital smile design uses digital tools to support visualisation and communication during aesthetic treatment planning. Final recommendations depend on clinical findings.", image: "/images/smile-design.webp" },
   { slug: "home-care-dentistry", name: "Home Care Dentistry", short: "Professional dental care options for patients at home.", detail: "Home care dental services are designed to bring professional dental care directly to patients where a home visit is suitable and available. Contact the clinic to discuss requirements.", image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1400&q=85" }
 ];
 
@@ -141,15 +141,33 @@ export const doctors: Doctor[] = [
     image: "/images/dr-kanimozi.jpeg",
   },
 
-  // 3. Dr. Mahathi Neralla
+  // 19. Dr. Anvitha
   {
-    name: "Dr. Mahathi Neralla",
+    name: "Dr. Anvitha",
     credentials: "MDS",
-    role: "Oral & Maxillofacial Surgeon",
-    bio: "Specialist team member at RD Dental Care.",
+    role: "Endodontist & Conservative Dentist | Guindy Clinic Head",
+    bio: "Specialised in crowns, laminates, veneers and full mouth rehabilitation.",
+    expertise: [
+      "Endodontics",
+      "Conservative Dentistry",
+      "Crowns",
+      "Laminates and Veneers",
+      "Full Mouth Rehabilitation",
+    ],
+    achievements: [],
+    image: "/images/dr-anvitha.jpeg",
+  },
+
+  // 3. Dr. M. Jayanthi
+  {
+    name: "Dr. M. Jayanthi",
+    credentials: "B. D. S",
+    role: "Oral & Maxillofacial Surgeon | Perambur clinic head",
+    bio: "Pursuing Fellowship in advanced aesthetic dentistry (FAAD) ",
     expertise: ["Oral and Maxillofacial Surgery", "Cosmetic Surgery"],
     achievements: [],
-    image: "/images/dr-mahathi-neralla.jpg",
+    registration: "Reg. No. 11676",
+    image: "/images/dr-m-jayanti.jpeg",
   },
 
   // 4. Dr. Arun Murugaiyan
@@ -246,38 +264,6 @@ export const doctors: Doctor[] = [
     image: "/images/dr-priyadarshini.jpg",
   },
 
-  // 13. Dr. Aradika
-  {
-    name: "Dr. Aradika",
-    credentials: "SBDS",
-    role: "General Dental Surgeon",
-    bio: "Clinical team member at RD Dental Care.",
-    expertise: ["General Dentistry"],
-    achievements: [],
-    image: "/images/dr-aradika.jpg",
-  },
-
-  // 14. Dr. Kavitha V Mohan
-  {
-    name: "Dr. Kavitha V Mohan",
-    credentials: "BDS",
-    role: "General Dental Surgeon",
-    bio: "Clinical team member at RD Dental Care.",
-    expertise: ["General Dentistry"],
-    achievements: [],
-    image: "/images/dr-kavitha-v-mohan.jpg",
-  },
-
-  // 15. Dr. Swetha Dhanabalan
-  {
-    name: "Dr. Swetha Dhanabalan",
-    credentials: "BDS",
-    role: "Restorative Dentist",
-    bio: "Clinical team member at RD Dental Care.",
-    expertise: ["Restorative Dentistry"],
-    achievements: [],
-    image: "/images/dr-swetha-dhanabalan.jpg",
-  },
 
   // 16. Dr. Shruthi Parthasarathy
   {
@@ -308,39 +294,24 @@ export const doctors: Doctor[] = [
 
   
 
-  // 19. Dr. Anvitha
-  {
-    name: "Dr. Anvitha",
-    credentials: "MDS",
-    role: "Endodontist & Conservative Dentist",
-    bio: "Specialised in crowns, laminates, veneers and full mouth rehabilitation.",
-    expertise: [
-      "Endodontics",
-      "Conservative Dentistry",
-      "Crowns",
-      "Laminates and Veneers",
-      "Full Mouth Rehabilitation",
-    ],
-    achievements: [],
-    image: "/images/dr-anvitha.jpg",
-  },
+  
 
 
 
   // 21. Dr. Jayanthi
-  {
-    name: "Dr. Jayanthi",
-    credentials: "BDS",
-    role: "Dental Surgeon",
-    bio: "Dental surgeon trained in oral surgical procedures, root canal treatment and dental crowns.",
-    expertise: [
-      "Oral Surgical Procedures",
-      "Root Canal Treatment",
-      "Dental Crowns",
-    ],
-    achievements: [],
-    image: "/images/dr-jayanthi.jpg",
-  },
+  // {
+  //   name: "Dr. Jayanthi",
+  //   credentials: "BDS",
+  //   role: "Dental Surgeon",
+  //   bio: "Dental surgeon trained in oral surgical procedures, root canal treatment and dental crowns.",
+  //   expertise: [
+  //     "Oral Surgical Procedures",
+  //     "Root Canal Treatment",
+  //     "Dental Crowns",
+  //   ],
+  //   achievements: [],
+  //   image: "/images/dr-jayanthi.jpg",
+  // },
 
   // 22. Dr. Pavithra
   {

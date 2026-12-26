@@ -59,11 +59,11 @@ export async function generateMetadata({
 
   if (!doctor) {
     return {
-      title: "Doctor Not Found | RD Dental Care",
+      title: "Doctor Not Found",
     };
   }
 
-  const title = `${doctor.name} | ${doctor.role} | RD Dental Care`;
+  const title = `${doctor.name} | ${doctor.role}`;
   const description = `${doctor.name} — ${doctor.credentials}. ${doctor.role} at RD Dental Care, Chennai. Explore professional qualifications, clinical expertise and achievements.`;
 
   return {

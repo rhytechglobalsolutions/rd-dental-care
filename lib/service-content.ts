@@ -30,7 +30,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "A considered approach to replacing missing teeth, designed around your oral health, bite, bone condition and long-term dental needs.",
     introTitle: "A stable foundation for a natural-looking smile",
     intro: "A dental implant is a small biocompatible fixture placed in the jawbone to support a replacement tooth. Once healing and integration have been assessed, a suitable restoration may be attached. Implants can be considered for replacing one missing tooth, several teeth or supporting selected full-arch solutions. The right approach depends on your bone health, gums, medical history and treatment goals.",
-    image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/Dental Implants.webp",
     benefits: [
       { title: "Independent tooth replacement", description: "A single implant may replace a missing tooth without relying on neighbouring teeth for support." },
       { title: "Bite function", description: "A properly planned restoration can help improve chewing function and everyday comfort." },
@@ -74,7 +74,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "Dental laser technology can support selected procedures when clinically appropriate. The treatment plan always begins with your diagnosis and dental needs.",
     introTitle: "Where dental laser technology may help",
     intro: "Dental lasers use focused light energy in specific dental applications. Depending on the equipment and clinical indication, lasers may be used in selected soft-tissue procedures, periodontal care and other dental treatments. Not every procedure is suitable for laser treatment, and conventional techniques may still be the better option. Your dentist will explain the recommended method and why it is appropriate for your condition.",
-    image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/dental laser.jpg",
     benefits: [
       { title: "Procedure-specific precision", description: "Laser energy can be directed at selected treatment areas when the clinical indication supports its use." },
       { title: "Selected soft-tissue applications", description: "Certain gum and soft-tissue procedures may be performed using appropriate laser systems." },
@@ -117,7 +117,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "Digital tools can support visualisation, planning and selected treatment workflows, helping your dentist explain the options available to you.",
     introTitle: "Bringing digital tools into treatment planning",
     intro: "Digital dentistry refers to the use of computer-assisted technologies in different stages of dental care. Depending on the clinical requirement and equipment available, digital tools may support imaging, smile analysis, restorative planning and guided workflows. These tools assist the dentist's clinical judgement; they do not replace a complete examination or guarantee a particular result.",
-    image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/digital dentistry.jpg",
     benefits: [
       { title: "Visual communication", description: "Digital visualisation can help patients understand certain aspects of their dental condition and proposed care." },
       { title: "Treatment planning support", description: "Digital records and planning tools may assist selected restorative, cosmetic and implant workflows." },
@@ -161,7 +161,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "When the inner tissue of a tooth becomes inflamed or infected, root canal treatment may help manage the problem and preserve the natural tooth.",
     introTitle: "When the inside of a tooth needs attention",
     intro: "Root canal treatment is used when the dental pulp inside a tooth becomes irreversibly inflamed, infected or damaged. The dentist removes the affected tissue, cleans and shapes the root canal system, and seals it with an appropriate material. The tooth may then need a suitable restoration, such as a crown, depending on how much healthy tooth structure remains.",
-    image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/root-canal-treatment.webp",
     benefits: [
       { title: "Treats internal infection", description: "The procedure addresses diseased or infected tissue inside the tooth." },
       { title: "May preserve your natural tooth", description: "When the tooth is restorable, root canal treatment may help avoid extraction." },
@@ -249,7 +249,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "Veneers may improve selected concerns involving tooth shape, colour, spacing and visible surface irregularities after a careful assessment.",
     introTitle: "A cosmetic option for selected smile concerns",
     intro: "Dental veneers are thin restorations bonded to the visible front surface of teeth. Depending on the material and case, they may be used to address selected concerns such as discolouration, worn edges, shape differences or minor spacing. Veneers are not suitable for every patient. Tooth health, bite, enamel, gum condition and habits such as grinding must be considered before treatment.",
-    image: "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/dental-veeners.webp",
     benefits: [
       { title: "Appearance-focused correction", description: "Veneers may help address selected visible concerns with tooth colour, shape and proportion." },
       { title: "Individual shade planning", description: "The intended appearance is discussed in relation to your natural teeth and facial features." },
@@ -293,7 +293,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "Oral surgery covers procedures involving the teeth, gums, jaw and surrounding oral structures. Every recommendation begins with a clinical assessment.",
     introTitle: "When a dental concern needs surgical care",
     intro: "Oral surgery includes a range of procedures used to diagnose or treat conditions affecting the mouth, teeth and supporting structures. Depending on the diagnosis, this may include selected tooth extractions, impacted tooth management, minor oral surgical procedures or other specialist interventions. The exact procedure, risks, anaesthesia and recovery expectations must be discussed with your treating clinician.",
-    image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/oral-surgery.webp",
     benefits: [
       { title: "Diagnosis-led care", description: "The recommended procedure is based on examination and appropriate diagnostic records." },
       { title: "Clear preparation", description: "You receive guidance about medication, eating, transport and other preparation where relevant." },
@@ -337,7 +337,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "Orthodontic treatment aims to improve the position of teeth and, where appropriate, the way upper and lower teeth meet.",
     introTitle: "More than a straighter smile",
     intro: "Orthodontics focuses on diagnosing and correcting irregular tooth positions and certain bite problems. Treatment may involve fixed braces, clear aligners or other appliances depending on the patient's age, dental development and clinical needs. A complete assessment is essential because crowding, spacing and bite concerns vary considerably from person to person.",
-    image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/orthodontic braces.jpg",
     benefits: [
       { title: "Tooth alignment", description: "Treatment can address selected crowding, spacing and tooth-position concerns." },
       { title: "Bite assessment", description: "Orthodontic planning considers how the upper and lower teeth meet." },
@@ -381,7 +381,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "Children's dental care focuses on prevention, monitoring dental development and helping young patients build positive oral-health habits.",
     introTitle: "Care for growing teeth and changing smiles",
     intro: "Pediatric dentistry addresses the oral-health needs of infants, children and adolescents. As children grow, their teeth, jaws and oral hygiene needs change. Regular dental visits can help identify concerns early, support preventive care and give parents practical guidance on brushing, diet and habits. The approach should be adapted to the child's age, comfort and developmental stage.",
-    image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/pediatric dentistry.jpg",
     benefits: [
       { title: "Prevention first", description: "Dental visits help assess risk factors and discuss preventive measures." },
       { title: "Monitoring development", description: "The dentist can review primary teeth, permanent tooth eruption and jaw development." },
@@ -425,7 +425,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "Healthy gums are essential to the support of your teeth. Early assessment can help identify inflammation and periodontal concerns.",
     introTitle: "Looking beyond the visible part of your teeth",
     intro: "Periodontics focuses on the gums and other structures that support the teeth. Plaque-related inflammation can cause gums to become red, swollen or prone to bleeding. In some people, periodontal disease can progress and affect the supporting bone. Treatment depends on the severity and may involve professional cleaning, deeper periodontal therapy, improved home care or specialist procedures.",
-    image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/gums treatment.jpg",
     benefits: [
       { title: "Early identification", description: "A periodontal examination helps assess gum inflammation and supporting tissue health." },
       { title: "Personalised care", description: "Treatment is selected according to gum condition, pocket measurements and other clinical findings." },
@@ -469,7 +469,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "Restorative dentistry focuses on repairing or replacing damaged teeth while considering strength, function, appearance and long-term oral health.",
     introTitle: "Thoughtful restoration begins with a clear diagnosis",
     intro: "Restorative dentistry includes treatments that repair teeth affected by decay, fracture, wear or previous dental work. Depending on the amount of remaining tooth structure, options may include tooth-coloured fillings, inlays, onlays, crowns or other restorations. The dentist considers the tooth's condition, bite, appearance and expected load before recommending a solution.",
-    image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/restorative dentistry.jpg",
     benefits: [
       { title: "Repair damaged teeth", description: "Suitable restorations can rebuild areas affected by decay, wear or fracture." },
       { title: "Support chewing function", description: "Restorative planning considers the way teeth meet and function together." },
@@ -513,7 +513,7 @@ export const serviceContent: ServiceContent[] = [
     heroDescription: "Cosmetic dentistry brings together appearance and dental function, with treatment options selected around your teeth, bite and personal goals.",
     introTitle: "Aesthetic improvements grounded in oral health",
     intro: "Cosmetic dentistry focuses on improving the appearance of teeth and smiles while considering oral health and function. Depending on your needs, options may include professional whitening, tooth-coloured restorations, reshaping, bonding, veneers or orthodontic treatment. Some concerns may have more than one solution, so a clinical examination helps identify the most conservative suitable option.",
-    image: "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1400&q=85",
+    image: "/images/cosmetic dentistry.webp",
     benefits: [
       { title: "A more balanced appearance", description: "Selected treatments can address concerns involving colour, shape, spacing and visible tooth damage." },
       { title: "Options for different needs", description: "Whitening, bonding, veneers and orthodontic care serve different purposes and are not interchangeable." },

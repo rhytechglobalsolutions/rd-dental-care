@@ -14,7 +14,7 @@ import CTA from "@/components/CTA";
 import { services } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Dental Treatments & Services | RD Dental Care Chennai",
+  title: "Dental Treatments & Services",
   description:
     "Explore dental implants, cosmetic dentistry, laser dentistry, digital dentistry and more at RD Dental Care, Chennai. Discover dental treatments designed around your needs.",
 };

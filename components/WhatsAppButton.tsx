@@ -4,15 +4,16 @@
 import { FaWhatsapp } from "react-icons/fa";
 
 export default function WhatsAppButton() {
-  const phoneNumber = "919150802343";
+  // const phoneNumber = "919150802343";
 
-  const message = encodeURIComponent(
-    "Hello RD Dental Care, I would like to know more about your dental treatments and book an appointment."
-  );
+  // const message = encodeURIComponent(
+  //   "Hello RD Dental Care, I would like to know more about your dental treatments and book an appointment."
+  // );
 
   return (
     <a
-      href={`https://wa.me/${phoneNumber}?text=${message}`}
+      // href={`https://wa.me/${phoneNumber}?text=${message}`}
+      href={`https://rddental.site.whautomate.com/1/home`}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with RD Dental Care on WhatsApp"

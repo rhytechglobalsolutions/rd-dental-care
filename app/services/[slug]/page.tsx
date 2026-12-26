@@ -19,7 +19,7 @@ import {
 } from "@/lib/service-content";
 import CTA from "@/components/CTA";
 
-const siteUrl = "https://www.prodentist.in";
+const siteUrl = "https://www.rddentalcare.com";
 
 export function generateStaticParams() {
   return serviceContent.map((service) => ({ slug: service.slug }));

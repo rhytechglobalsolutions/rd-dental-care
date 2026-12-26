@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { services } from "@/lib/site";
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://www.prodentist.in";
+  const base = "https://www.rddentalcare.com";
   const pages = [
     "",
     "about",

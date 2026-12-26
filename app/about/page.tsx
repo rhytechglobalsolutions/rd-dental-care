@@ -15,7 +15,7 @@ import SectionTitle from "@/components/SectionTitle";
 import CTA from "@/components/CTA";
 
 export const metadata: Metadata = {
-  title: "About Us | RD Dental Care & GV Dental Care",
+  title: "About Us",
   description:
     "Discover the story of RD Dental Care and GV Dental Care, established in Chennai in 2008. Learn about our approach to compassionate, patient-centred dental healthcare.",
 };
@@ -282,15 +282,11 @@ export default function About() {
               </h2>
 
               <p className="mt-9 text-sm leading-[2.1] text-[#687587]">
-                Inaugurated in 2008, RD Dental Care started at Kodambakkam
-                and GV Dental Care at Perambur. Since then, our clinics
-                have aimed to be a dependable part of the community’s
-                healthcare journey.
+                RD Dental Care is a renowned clinic providing speciality DENTAL treatments with set standard and high quality care since 2008 . Initially started as a simple single dental chair practice at KODAMBAKKAM  station road in the year 2008, currently Dr. Santhosh together with his wife Dr. Nandhini and a team of dental specialist are running 2 clinics in KODAMBAKKAM with 5 dental units now transformed as a speciality DENTAL centre providing  one of a kind of dental care focusing on quality and sterilization at international standards. The clinics are completely digital and all latest technologies till date were incorporated in the practice. 
               </p>
 
               <p className="mt-5 text-sm leading-[2.1] text-[#687587]">
-                Through dedication and evolving practices, we work to
-                enhance the oral health and wellbeing of our patients.
+                Another branch with same standards was started in the year 2012 at perambur which is now a speciality digital dental clinic with 2 dental units and inhouse dental xray facility. We had started a similar new dental clinic in Guindy in the year 2026 with 2 dental units.RD DENTAL CARE aims to provide quality dentistry across city in different locations with same level of care under the brand name RD DENTAL CARE.
               </p>
 
               {/* Stats */}

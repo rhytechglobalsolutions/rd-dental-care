@@ -6,7 +6,7 @@ import SectionTitle from "@/components/SectionTitle";
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact & Appointments | RD Dental Care",
+  title: "Contact & Appointments",
   description:
     "Contact RD Dental Care and GV Dental Care in Chennai to enquire about appointments, dental implants, cosmetic dentistry and other dental services.",
   alternates: {
