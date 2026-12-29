@@ -6,9 +6,9 @@ import SectionTitle from "@/components/SectionTitle";
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
-  title: "Contact & Appointments",
+  title: "RD Dental Clinic Locations & Contact Details",
   description:
-    "Contact RD Dental Care and GV Dental Care in Chennai to enquire about appointments, dental implants, cosmetic dentistry and other dental services.",
+    "Contact RD Dental to book a dental appointment in Chennai. Visit our clinics in Kodambakkam, Perambur, Rangarajapuram and Guindy for quality dental care.",
   alternates: {
     canonical: "https://www.rddentalcare.com/contact",
   },
