@@ -19,3 +19,24 @@ const builder = imageUrlBuilder(sanityClient);
 export function urlFor(source: Parameters<typeof builder.image>[0]) {
   return builder.image(source).auto("format");
 }
+
+// Fetch all published blog posts for the sitemap
+export async function getPublishedPosts() {
+  return sanityClient.fetch(
+    `*[
+      _type == "post" &&
+      defined(slug.current) &&
+      defined(publishedAt) &&
+      publishedAt <= now()
+    ] | order(publishedAt desc) {
+      "slug": slug.current,
+      publishedAt
+    }`,
+    {},
+    {
+      next: {
+        revalidate: 3600,
+      },
+    }
+  );
+}
