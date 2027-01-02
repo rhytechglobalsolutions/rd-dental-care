@@ -254,7 +254,7 @@ export default function Team() {
                   className="group relative flex flex-col overflow-hidden border border-[#102b50]/10 bg-[#fbfaf7] transition-all duration-500 hover:-translate-y-2 hover:border-[#b38b3d]/60 hover:shadow-[0_24px_65px_rgba(16,43,80,0.09)]"
                 >
                   {/* DOCTOR PHOTOGRAPH */}
-                  <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-[#e9e4d9]">
+                  <div className="relative flex aspect-[9/10] items-center justify-center overflow-hidden bg-[#e9e4d9]">
                     <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(183,145,77,0.18),transparent_65%)]" />
 
                     {doctor.image ? (

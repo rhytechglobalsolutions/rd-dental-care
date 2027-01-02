@@ -37,8 +37,8 @@ export const doctors: Doctor[] = [
   // 1. Dr. R. Santhosh Kumar
   {
     name: "Dr. R. Santhosh Kumar",
-    credentials: "MDS, PDCFS, FCCD",
-    role: "Restorative Dentist & Smile Designer",
+    credentials: "MDS, PDCFS, FACDI(AMERICAN ACADEMY OF COSMETIC DENTISTRY)",
+    role: "FMR & TMD Specialist, Restorative Dentist & Smile Designer",
     bio: "Tamil Nadu Dr. M.G.R. Medical University Gold Medalist in MDS (Oral Medicine & Radiology). Fellowship in Cosmetic Dentistry from the Academy of Cosmetic Dentistry India. Post Diploma in Forensics and Criminology. Certified in Digital Smile Designing and Digital Implant Workflow.",
     expertise: [
       "Restorative Dentistry",
@@ -61,7 +61,7 @@ export const doctors: Doctor[] = [
   // 2. Dr. V. Nandhini
   {
     name: "Dr. V. Nandhini",
-    credentials: "MDS, PhD",
+    credentials: "MDS,(PhD)",
     role: "Periodontist, Implantologist & Professor",
     bio: "Professor at Sathyabama Dental College. Student Counsellor for Resident Doctors. Holds an MDS in Periodontology and Implantology from The Tamil Nadu Dr. M.G.R. Medical University. Specialised in advanced periodontal and implant procedures.",
     expertise: [
@@ -103,7 +103,7 @@ export const doctors: Doctor[] = [
       "Nominated for Iconic PG Award – 2026",
       "Best Research Scholar – 2026",
     ],
-    registration: "Tamil Nadu Dental Council No. 3555",
+    registration: "Tamil Nadu Dental Council No. 35555",
     image: "/images/dr-varshini.jpeg",
   },
 
@@ -162,9 +162,9 @@ export const doctors: Doctor[] = [
   {
     name: "Dr. M. Jayanthi",
     credentials: "B. D. S",
-    role: "Oral & Maxillofacial Surgeon | Perambur clinic head",
+    role: "Dental Surgeon | Perambur clinic head",
     bio: "Pursuing Fellowship in advanced aesthetic dentistry (FAAD) ",
-    expertise: ["Oral and Maxillofacial Surgery", "Cosmetic Surgery"],
+    expertise: ["General Dentist", "Cosmetic Dentist"],
     achievements: [],
     registration: "Reg. No. 11676",
     image: "/images/dr-m-jayanti.jpeg",
@@ -197,9 +197,9 @@ export const doctors: Doctor[] = [
   {
     name: "Dr. Gayathri K",
     credentials: "BDS, MDS",
-    role: "Dental Surgeon",
+    role: "Pediatric Dentist",
     bio: "Clinical team member at RD Dental Care.",
-    expertise: ["Dental Surgery"],
+    expertise: ["Pediatric Dentist"],
     achievements: [],
     image: "/images/dr-gayathri-k.jpg",
   },
@@ -253,16 +253,6 @@ export const doctors: Doctor[] = [
     image: "/images/dr-dharshini-g.jpg",
   },
 
-  // 12. Dr. Priyadarshini
-  {
-    name: "Dr. Priyadarshini",
-    credentials: "BDS",
-    role: "General Dental Surgeon",
-    bio: "Clinical team member at RD Dental Care.",
-    expertise: ["General Dentistry"],
-    achievements: [],
-    image: "/images/dr-priyadarshini.jpg",
-  },
 
 
   // 16. Dr. Shruthi Parthasarathy

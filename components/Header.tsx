@@ -50,6 +50,7 @@ export default function Header() {
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
+
     return () => {
       document.body.style.overflow = "";
     };
@@ -162,7 +163,6 @@ export default function Header() {
                 {/* Treatments dropdown */}
                 {link.drop && (
                   <div className="invisible absolute left-1/2 top-full w-[620px] -translate-x-1/2 translate-y-4 border border-[#e8dfce] bg-[#fbfaf7] p-7 opacity-0 shadow-[0_25px_80px_rgba(10,32,60,0.15)] transition-all duration-500 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
-
                     <div className="mb-7 flex items-end justify-between border-b border-[#e8dfce] pb-5">
                       <div>
                         <span className="text-[9px] font-bold uppercase tracking-[0.3em] text-[#f4c947]">
@@ -230,7 +230,7 @@ export default function Header() {
               className="group relative inline-flex items-center gap-5 overflow-hidden bg-[#f4c947] px-5 py-[17px] text-[9px] font-bold uppercase tracking-[0.16em] text-black transition-all duration-500 hover:bg-[#102b50] 2xl:px-7"
             >
               <span className="relative z-10">
-                Book a Consultation
+                Book an Appointment
               </span>
 
               <ArrowUpRight
@@ -242,19 +242,32 @@ export default function Header() {
             </Link>
           </div>
 
-          {/* Mobile menu toggle */}
-          <button
-            aria-label={open ? "Close menu" : "Open menu"}
-            aria-expanded={open}
-            onClick={() => setOpen(!open)}
-            className="grid h-12 w-12 shrink-0 place-items-center border border-[#d9cfbc] text-[#102b50] transition-colors hover:border-[#f4c947] hover:bg-[#102b50] hover:text-white xl:hidden"
-          >
-            {open ? <X size={21} /> : <Menu size={21} />}
-          </button>
+          {/* Mobile appointment button + menu toggle */}
+          <div className="flex shrink-0 items-center gap-2 xl:hidden">
+            <Link
+              href="/contact"
+              onClick={closeMenu}
+              className="inline-flex min-h-11 items-center justify-center gap-2 bg-[#f4c947] px-3.5 text-[9px] font-bold uppercase tracking-[0.08em] text-[#071a32] transition-colors duration-300 hover:bg-[#102b50] hover:text-white sm:px-5 sm:text-[10px] sm:tracking-[0.12em]"
+            >
+              Book Appointment
+              <ArrowUpRight size={14} />
+            </Link>
+
+            <button
+              aria-label={open ? "Close menu" : "Open menu"}
+              aria-expanded={open}
+              aria-controls="mobile-navigation"
+              onClick={() => setOpen(!open)}
+              className="grid h-11 w-11 shrink-0 place-items-center border border-[#d9cfbc] text-[#102b50] transition-colors hover:border-[#f4c947] hover:bg-[#102b50] hover:text-white"
+            >
+              {open ? <X size={21} /> : <Menu size={21} />}
+            </button>
+          </div>
         </div>
 
         {/* Mobile navigation */}
         <div
+          id="mobile-navigation"
           className={`overflow-hidden border-t border-[#e9e1d2] bg-[#fbfaf7] transition-all duration-500 xl:hidden ${
             open
               ? "max-h-[85vh] overflow-y-auto opacity-100"
@@ -262,7 +275,6 @@ export default function Header() {
           }`}
         >
           <nav className="px-6 pb-8 pt-4 sm:px-10">
-
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-8 bg-[#f4c947]" />
               <span className="text-[9px] font-bold uppercase tracking-[0.28em] text-[#f4c947]">
@@ -276,6 +288,7 @@ export default function Header() {
                   <div className="border-b border-[#e9e1d2]">
                     <button
                       onClick={() => setTreatmentOpen(!treatmentOpen)}
+                      aria-expanded={treatmentOpen}
                       className="flex w-full items-center justify-between py-4 text-left text-[11px] font-bold uppercase tracking-[0.16em] text-[#173657]"
                     >
                       {link.label}
@@ -331,14 +344,14 @@ export default function Header() {
               </div>
             ))}
 
-            <Link
+            {/* <Link
               href="/contact"
               onClick={closeMenu}
               className="mt-7 flex items-center justify-between bg-[#f4c947] px-6 py-5 text-[10px] font-bold uppercase tracking-[0.17em] text-white transition-colors hover:bg-[#102b50]"
             >
               Book a Consultation
               <ArrowUpRight size={17} />
-            </Link>
+            </Link> */}
 
             <a
               href="tel:+919150802343"

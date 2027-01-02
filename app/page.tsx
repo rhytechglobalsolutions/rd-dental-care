@@ -713,7 +713,7 @@ export default function Home() {
           </motion.div>
         </div>
 
-        <div className="absolute bottom-0 right-0 hidden w-[360px] border-l border-t border-white/20 bg-[#0a2342]/75 p-9 backdrop-blur-xl lg:block xl:w-[390px]">
+        {/* <div className="absolute bottom-0 right-0 hidden w-[360px] border-l border-t border-white/20 bg-[#0a2342]/75 p-9 backdrop-blur-xl lg:block xl:w-[390px]">
           <div className="mb-6 flex items-center justify-between">
             <span className="text-[9px] font-semibold uppercase tracking-[0.3em] text-[#dfbf79]">
               Our philosophy
@@ -735,7 +735,7 @@ export default function Home() {
               Est. 2008
             </span>
           </div>
-        </div>
+        </div> */}
 
         <div className="absolute bottom-0 left-0 h-[2px] w-full bg-gradient-to-r from-transparent via-[#c5a15c]/80 to-transparent" />
       </section>
